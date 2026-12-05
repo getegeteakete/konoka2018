@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>konoka2018 | クリーパー乗り物セット（マイクラ統合版アドオン）</title>
-<meta name="description" content="Minecraft統合版アドオン「クリーパー乗り物セット」全7種（車・飛行機・飛行船・気球・ロボット・ぬいぐるみ・ロケット）のダウンロードページ。乗って動かせる乗り物セット v1.4。">
+<meta name="description" content="Minecraft統合版アドオン「クリーパー乗り物セット」全8種（車・飛行機・飛行船・気球・ロボット・ぬいぐるみ・ロケット・犬）のダウンロードページ。乗って動かせる乗り物セット v1.5。">
 <meta property="og:title" content="konoka2018 | クリーパー乗り物セット">
-<meta property="og:description" content="マイクラ統合版で乗れる・飛べる・ついてくる、クリーパー乗り物7種セットのアドオン。">
+<meta property="og:description" content="マイクラ統合版で乗れる・飛べる・ついてくる、クリーパー乗り物8種セットのアドオン。">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/car.webp">
 
@@ -138,24 +138,24 @@
     <div class="site-name">konoka2018</div>
     <h1>クリーパー乗り物セット</h1>
     <p class="lead">マイクラ統合版（スマホ・Switch・PC）で使えるアドオン。<br>
-    乗って運転できる車、空を飛ぶ飛行機・飛行船・気球、自動でついてくるロボット、置いて可愛いぬいぐるみ、空高くまで飛べるロケット、全7種入り。</p>
-    <span class="version">バージョン v1.4 / Minecraft 統合版対応</span>
+    乗って運転できる車、空を飛ぶ飛行機・飛行船・気球、自動でついてくるロボット、置いて可愛いぬいぐるみ、空高くまで飛べるロケット、骨でテイムできるクリーパー犬、全8種入り。</p>
+    <span class="version">バージョン v1.5 / Minecraft 統合版対応</span>
   </header>
 
   <div class="download-box">
     <p class="download-count">ダウンロード数：<strong id="download-count">―</strong> 回</p>
-    <!-- メインのダウンロードボタン：GitHub Releases（getegeteakete/konoka2018, タグ v1.4）のアセット。
+    <!-- メインのダウンロードボタン：GitHub Releases（getegeteakete/konoka2018, タグ v1.5）のアセット。
          このリンク経由のダウンロード数が GitHub に記録され、下のスクリプトで取得して表示します。 -->
     <a id="btn-download" class="btn-download"
-       href="https://github.com/getegeteakete/konoka2018/releases/download/v1.4/creeper_vehicles.mcaddon"
+       href="https://github.com/getegeteakete/konoka2018/releases/download/v1.5/creeper_vehicles.mcaddon"
        download>⬇ ダウンロードする（無料）</a>
-    <p class="file-info">ファイル：creeper_vehicles.mcaddon（約41KB）</p>
+    <p class="file-info">ファイル：creeper_vehicles.mcaddon（約46KB）</p>
     <p class="fallback">うまくダウンロードできない場合は
       <a id="link-fallback" href="creeper_vehicles.mcaddon" download>こちら（予備リンク）</a>
       からどうぞ。</p>
   </div>
 
-  <h2>収録アイテム（全7種）</h2>
+  <h2>収録アイテム（全8種）</h2>
   <div class="grid">
     <div class="item">
       <img src="img/car.webp" alt="クリーパー号（車）">
@@ -206,6 +206,13 @@
         <p>クリーパー型のロケット。飛行系で一番速く、空高くまで一気に飛べます。</p>
       </div>
     </div>
+    <div class="item">
+      <img src="img/dog.webp" alt="クリーパー犬">
+      <div class="body">
+        <h3>🐶 クリーパー犬</h3>
+        <p>顔はクリーパーなのに体は犬。骨でテイムすると飼い主についてくる、しっぽを振る可愛い相棒です。</p>
+      </div>
+    </div>
   </div>
 
   <h2>入れ方（導入方法）</h2>
@@ -215,7 +222,7 @@
       <li>ダウンロードしたファイルを開く → マイクラが起動して「インポート開始」と表示されれば取り込み成功</li>
       <li>ワールドを新規作成（または既存ワールドの設定を開く）</li>
       <li>「リソースパック」と「ビヘイビアパック」の両方で、クリーパー乗り物セットを有効化する</li>
-      <li>クリエイティブモードでスポーンエッグ（検索で「クリーパー」）から7種を呼び出して遊ぶ</li>
+      <li>クリエイティブモードでスポーンエッグ（検索で「クリーパー」）から8種を呼び出して遊ぶ</li>
     </ol>
     <p class="note">※ Switchではファイルを直接開けないため、スマホ／PCで取り込んだワールド経由で遊んでください。<br>
     ※ 飛行機・飛行船・気球の上下操作の感覚は、機種やバージョンで少し変わることがあります。</p>
@@ -273,13 +280,18 @@
         <span class="cmd"><code>/summon creepervehicles:creeper_rocket ~ ~ ~</code></span>
         <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_rocket ~ ~ ~">コピー</button>
       </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🐶 クリーパー犬</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_dog ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_dog ~ ~ ~">コピー</button>
+      </div>
     </div>
 
     <h3>3. スポーンエッグで出す方法</h3>
     <ol>
       <li>クリエイティブモードで <strong>Eキー</strong> を押してインベントリを開く</li>
       <li>「スポーンエッグ」の欄（または検索）で「<strong>クリーパー号</strong>」と検索する</li>
-      <li>出てきたスポーンエッグを持って、地面をクリックすると出現します（飛行機・飛行船・気球・ロボット・ぬいぐるみ・ロケットも同じ手順です）</li>
+      <li>出てきたスポーンエッグを持って、地面をクリックすると出現します（飛行機・飛行船・気球・ロボット・ぬいぐるみ・ロケット・犬も同じ手順です）</li>
     </ol>
 
     <h3>4. 乗り方・遊び方</h3>
@@ -287,6 +299,7 @@
       <li><strong>車・飛行機・飛行船・気球・ロケット：</strong>近づいて<strong>右クリック</strong>すると乗れます。乗った状態で移動キー（WASD）で運転・操縦します。飛行機・飛行船・気球は空を飛べて、ロケットは飛行系で一番速く、空高くまで飛べます。</li>
       <li><strong>ロボット：</strong>火薬を持って右クリックするとテイム（仲間化）できます。テイムすると、自動で歩いてついてきます。</li>
       <li><strong>ぬいぐるみ：</strong>乗るものではなく、置いて飾るアイテムです。好きな場所に出して置いてください。</li>
+      <li><strong>クリーパー犬：</strong>骨を持って右クリックするとテイム（仲間化）できます。テイムした犬は飼い主についてきて、しっぽを振ります。犬を触ると（右クリックで）おすわり／立つの切り替えができます。</li>
     </ul>
 
     <h3>困ったとき</h3>
@@ -297,23 +310,22 @@
     </ul>
   </div>
 
-  <h2>前のバージョンから v1.4 への更新方法</h2>
+  <h2>前のバージョンから v1.5 への更新方法</h2>
   <div class="steps">
     <h3>更新の手順</h3>
     <ol>
-      <li>このサイトの一番上にあるボタンから、新しい <strong>creeper_vehicles.mcaddon（v1.4）</strong> をダウンロードする</li>
+      <li>このサイトの一番上にあるボタンから、新しい <strong>creeper_vehicles.mcaddon（v1.5）</strong> をダウンロードする</li>
       <li>ダウンロードしたファイルを開く → マイクラが起動してインポートされます。同じアドオンの新しい版として、そのまま上書き気味に入ります</li>
-      <li><strong>一番確実なのは、新しいワールドを作って遊ぶことです。</strong>新しいワールドを作成し、上の「使い方（パソコン版）」と同じ手順で、アドオン画面から <strong>Creeper Vehicles</strong> のリソースパックとビヘイビアパックを両方とも有効化してください</li>
-      <li><strong>今までのワールドで続けて使いたい場合：</strong>そのワールドの設定（鉛筆マークの編集画面）の「アドオン」で、Creeper Vehicles を一度<strong>「無効化」</strong>してから、もう一度<strong>「有効化」</strong>すると、新しい版に切り替わることがあります</li>
-      <li>それでも前の版のまま変わらない場合は、そのワールドは古い版で固定されてしまっています。無理に直そうとせず、新しいワールドで遊ぶのが確実です</li>
+      <li><strong>同じワールドのままで更新できます。</strong>新しい版をインポートすれば、今まで遊んでいたワールドでも新しい版に切り替わり、ワールドに置いてある乗り物なども自動で新しい版になります。新しくワールドを作り直す必要はありません</li>
+      <li>もし切り替わらない場合は、そのワールドの設定（鉛筆マークの編集画面）の「アドオン」で、Creeper Vehicles を一度<strong>「無効化」</strong>してから、もう一度<strong>「有効化」</strong>してみてください</li>
     </ol>
     <p class="note">⚠ 大事なワールドで試す前に、ワールド一覧でそのワールドの<strong>コピー（複製）</strong>を作ってから試すのがおすすめです。コピーで問題なければ、安心して元のワールドでも更新できます。</p>
 
-    <h3>v1.4で変わったこと</h3>
+    <h3>v1.5で変わったこと</h3>
     <ul>
-      <li><strong>クリーパーのぬいぐるみを小さく＆可愛く作り直しました</strong>。大きさは前の版の約半分（全高 約0.94ブロック）になって、頬のチークや丸みのある形で、もっと可愛くなりました</li>
-      <li>変わったのはぬいぐるみだけで、ほかの6種（車・飛行機・飛行船・気球・ロボット・ロケット）はそのままです。収録アイテムは引き続き<strong>全7種</strong>です</li>
-      <li>ぬいぐるみの呼び出しコマンドは、上の「使い方（パソコン版）」のコマンド一覧にあるものをそのまま使えます</li>
+      <li><strong>8種目「クリーパー犬」が増えました</strong>。顔はクリーパーなのに体は犬で、骨を持って右クリックするとテイムでき、テイムした犬は飼い主についてきて、しっぽを振ります。犬を触ると（右クリックで）おすわり／立つの切り替えができます。収録アイテムは<strong>全8種</strong>になりました</li>
+      <li>ほかの7種（車・飛行機・飛行船・気球・ロボット・ぬいぐるみ・ロケット）はそのままです</li>
+      <li>クリーパー犬の呼び出しコマンドは、上の「使い方（パソコン版）」のコマンド一覧に追加してあります</li>
     </ul>
   </div>
 
@@ -328,7 +340,7 @@
   </div>
 
   <footer>
-    konoka2018 ― クリーパー乗り物セット v1.4<br>
+    konoka2018 ― クリーパー乗り物セット v1.5<br>
     本アドオンは非公式のファンメイド作品です。Minecraft 公式製品ではありません。
   </footer>
 </div>
@@ -336,8 +348,8 @@
 <script>
   // ===== 設定 =====
   const GITHUB_REPO = 'getegeteakete/konoka2018';
-  const RELEASE_TAG = 'v1.4';
-  const RELEASE_API_URL = 'https://api.github.com/repos/getegeteakete/konoka2018/releases/tags/v1.4';
+  const RELEASE_TAG = 'v1.5';
+  const RELEASE_API_URL = 'https://api.github.com/repos/getegeteakete/konoka2018/releases/tags/v1.5';
 
   // ===== UTMパラメータの保持＆ダウンロードリンクへの引き継ぎ =====
   // 広告やSNSリンクに付いた utm_source / utm_medium / utm_campaign 等を覚えておき、
@@ -365,7 +377,7 @@
   linkFallback.href = withUtm(linkFallback.href);
 
   // ===== ダウンロード数の表示（GitHub Releases の download_count） =====
-  // GitHub API から Release (v1.4) の全アセットの download_count を合計して表示します。
+  // GitHub API から Release (v1.5) の全アセットの download_count を合計して表示します。
   // 取得に失敗した場合は「―」のままにして、ページは壊れません。
   fetch(RELEASE_API_URL, {
     headers: { 'Accept': 'application/vnd.github+json' }
