@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>konoka2018 | クリーパー乗り物セット（マイクラ統合版アドオン）</title>
+<meta name="description" content="Minecraft統合版アドオン「クリーパー乗り物セット」全5種（車・飛行機・飛行船・気球・ロボット）のダウンロードページ。乗って動かせる乗り物セット v1.2。">
+<meta property="og:title" content="konoka2018 | クリーパー乗り物セット">
+<meta property="og:description" content="マイクラ統合版で乗れる・飛べる・ついてくる、クリーパー乗り物5種セットのアドオン。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/car.webp">
+
+<!-- ============================================================
+  追跡タグ（Google Analytics 4）
+  使い方：下の GA_MEASUREMENT_ID の 'G-XXXXXXXXXX' を、
+  あなたの Google Analytics 測定ID（例：G-ABC1234567）に
+  差し替えるだけで有効になります。
+  差し替えない間は、タグは読み込まれず何も送信されません。
+============================================================ -->
+<script>
+  const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX'; // ← ここを自分の測定IDに差し替え
+  if (GA_MEASUREMENT_ID && !GA_MEASUREMENT_ID.includes('XXXX')) {
+    const gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+    document.head.appendChild(gaScript);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_MEASUREMENT_ID);
+  }
+</script>
+
+<!-- Vercel Analytics（Vercelにデプロイすると自動で有効になります） -->
+<script defer src="/_vercel/insights/script.js"></script>
+
+<style>
+  :root {
+    --green: #3fae2a;
+    --green-dark: #2b7a1d;
+    --green-light: #7ed957;
+    --bg: #10160e;
+    --card: #1c2618;
+    --text: #f2f7ee;
+    --muted: #b9c9b0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px 64px; }
+  header {
+    text-align: center;
+    padding: 48px 16px 24px;
+  }
+  .site-name {
+    font-size: 14px; letter-spacing: .35em; color: var(--green-light);
+    text-transform: uppercase; margin-bottom: 8px;
+  }
+  h1 { font-size: clamp(26px, 6vw, 42px); line-height: 1.3; }
+  .lead { color: var(--muted); margin-top: 12px; font-size: clamp(14px, 3.8vw, 17px); }
+  .version {
+    display: inline-block; margin-top: 14px; padding: 2px 14px;
+    border: 1px solid var(--green); border-radius: 999px;
+    color: var(--green-light); font-size: 14px;
+  }
+  .download-box {
+    text-align: center; margin: 28px auto 8px; padding: 28px 16px;
+    background: var(--card); border: 2px solid var(--green-dark); border-radius: 16px;
+  }
+  .download-count { font-size: 18px; margin-bottom: 14px; }
+  .download-count strong { color: var(--green-light); font-size: 24px; }
+  .btn-download {
+    display: inline-block; width: min(520px, 100%);
+    padding: 18px 24px; border-radius: 12px;
+    background: linear-gradient(180deg, var(--green-light), var(--green));
+    color: #0c1408; font-size: clamp(18px, 5vw, 22px); font-weight: 800;
+    text-decoration: none; box-shadow: 0 6px 0 var(--green-dark);
+  }
+  .btn-download:active { transform: translateY(3px); box-shadow: 0 3px 0 var(--green-dark); }
+  .fallback { margin-top: 14px; font-size: 13px; color: var(--muted); }
+  .fallback a { color: var(--muted); }
+  .file-info { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  h2 { font-size: clamp(20px, 5vw, 26px); margin: 44px 0 16px; text-align: center; }
+  .grid {
+    display: grid; gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .item {
+    background: var(--card); border-radius: 14px; overflow: hidden;
+    border: 1px solid #2c3d26;
+  }
+  .item img { width: 100%; height: 190px; object-fit: cover; display: block; }
+  .item .body { padding: 14px 16px 18px; }
+  .item h3 { font-size: 18px; margin-bottom: 6px; }
+  .item p { color: var(--muted); font-size: 14px; }
+  .steps {
+    background: var(--card); border-radius: 14px; padding: 20px 22px;
+    border: 1px solid #2c3d26;
+  }
+  .steps ol { padding-left: 22px; }
+  .steps li { margin: 8px 0; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 12px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 56px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="site-name">konoka2018</div>
+    <h1>クリーパー乗り物セット</h1>
+    <p class="lead">マイクラ統合版（スマホ・Switch・PC）で使えるアドオン。<br>
+    乗って運転できる車、空を飛ぶ飛行機・飛行船・気球、自動でついてくるロボット、全5種入り。</p>
+    <span class="version">バージョン v1.2 / Minecraft 統合版対応</span>
+  </header>
+
+  <div class="download-box">
+    <p class="download-count">ダウンロード数：<strong id="download-count">―</strong> 回</p>
+    <!-- メインのダウンロードボタン：GitHub Releases（getegeteakete/konoka2018, タグ v1.2）のアセット。
+         このリンク経由のダウンロード数が GitHub に記録され、下のスクリプトで取得して表示します。 -->
+    <a id="btn-download" class="btn-download"
+       href="https://github.com/getegeteakete/konoka2018/releases/download/v1.2/creeper_vehicles.mcaddon"
+       download>⬇ ダウンロードする（無料）</a>
+    <p class="file-info">ファイル：creeper_vehicles.mcaddon（約29KB）</p>
+    <p class="fallback">うまくダウンロードできない場合は
+      <a id="link-fallback" href="creeper_vehicles.mcaddon" download>こちら（予備リンク）</a>
+      からどうぞ。</p>
+  </div>
+
+  <h2>収録アイテム（全5種）</h2>
+  <div class="grid">
+    <div class="item">
+      <img src="img/car.webp" alt="クリーパー号（車）">
+      <div class="body">
+        <h3>🚗 クリーパー号</h3>
+        <p>正面がクリーパーの顔の車。アンパンマン号みたいに乗って運転できます。タイヤ・ライト・座席・ハンドルまで作り込みました。</p>
+      </div>
+    </div>
+    <div class="item">
+      <img src="img/plane.webp" alt="クリーパー飛行機">
+      <div class="body">
+        <h3>✈️ クリーパー飛行機</h3>
+        <p>先頭がクリーパーの顔の飛行機。プロペラが回って空を飛べます。</p>
+      </div>
+    </div>
+    <div class="item">
+      <img src="img/airship.webp" alt="クリーパー飛行船">
+      <div class="body">
+        <h3>🎈 クリーパー飛行船</h3>
+        <p>大きなバルーンがクリーパーの顔の飛行船。ゴンドラに2人乗りで、ゆっくり空を飛びます。</p>
+      </div>
+    </div>
+    <div class="item">
+      <img src="img/balloon.webp" alt="クリーパー気球">
+      <div class="body">
+        <h3>🪂 クリーパー気球</h3>
+        <p>球皮がクリーパーの顔の熱気球。かごに乗ってふわっと浮かび上がります。</p>
+      </div>
+    </div>
+    <div class="item">
+      <img src="img/robot.webp" alt="クリーパーロボット">
+      <div class="body">
+        <h3>🤖 クリーパーロボット</h3>
+        <p>頭がクリーパーの巨大ロボット。火薬でテイムすると、自動で歩いてついてきます。歩行アニメーション付き。</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>入れ方（導入方法）</h2>
+  <div class="steps">
+    <ol>
+      <li>上のボタンから <strong>creeper_vehicles.mcaddon</strong> をダウンロードする</li>
+      <li>ダウンロードしたファイルを開く → マイクラが起動して「インポート開始」と表示されれば取り込み成功</li>
+      <li>ワールドを新規作成（または既存ワールドの設定を開く）</li>
+      <li>「リソースパック」と「ビヘイビアパック」の両方で、クリーパー乗り物セットを有効化する</li>
+      <li>クリエイティブモードでスポーンエッグ（検索で「クリーパー」）から5種を呼び出して遊ぶ</li>
+    </ol>
+    <p class="note">※ Switchではファイルを直接開けないため、スマホ／PCで取り込んだワールド経由で遊んでください。<br>
+    ※ 飛行機・飛行船・気球の上下操作の感覚は、機種やバージョンで少し変わることがあります。</p>
+  </div>
+
+  <footer>
+    konoka2018 ― クリーパー乗り物セット v1.2<br>
+    本アドオンは非公式のファンメイド作品です。Minecraft 公式製品ではありません。
+  </footer>
+</div>
+
+<script>
+  // ===== 設定 =====
+  const GITHUB_REPO = 'getegeteakete/konoka2018';
+  const RELEASE_TAG = 'v1.2';
+  const RELEASE_API_URL = 'https://api.github.com/repos/getegeteakete/konoka2018/releases/tags/v1.2';
+
+  // ===== UTMパラメータの保持＆ダウンロードリンクへの引き継ぎ =====
+  // 広告やSNSリンクに付いた utm_source / utm_medium / utm_campaign 等を覚えておき、
+  // ダウンロードリンクにも引き継ぐことで、どこから来たダウンロードか追跡できるようにします。
+  const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  const pageParams = new URLSearchParams(location.search);
+  const utm = {};
+  UTM_KEYS.forEach(function (key) {
+    const v = pageParams.get(key) || sessionStorage.getItem('konoka2018_' + key);
+    if (v) {
+      utm[key] = v;
+      try { sessionStorage.setItem('konoka2018_' + key, v); } catch (e) {}
+    }
+  });
+  function withUtm(url) {
+    const keys = Object.keys(utm);
+    if (!keys.length) return url;
+    const u = new URL(url, location.href);
+    keys.forEach(function (key) { u.searchParams.set(key, utm[key]); });
+    return u.toString();
+  }
+  const btnDownload = document.getElementById('btn-download');
+  const linkFallback = document.getElementById('link-fallback');
+  btnDownload.href = withUtm(btnDownload.href);
+  linkFallback.href = withUtm(linkFallback.href);
+
+  // ===== ダウンロード数の表示（GitHub Releases の download_count） =====
+  // GitHub API から Release (v1.2) の全アセットの download_count を合計して表示します。
+  // 取得に失敗した場合は「―」のままにして、ページは壊れません。
+  fetch(RELEASE_API_URL, {
+    headers: { 'Accept': 'application/vnd.github+json' }
+  })
+    .then(function (res) { if (!res.ok) throw new Error('GitHub API ' + res.status); return res.json(); })
+    .then(function (release) {
+      const total = (release.assets || []).reduce(function (sum, a) {
+        return sum + (a.download_count || 0);
+      }, 0);
+      document.getElementById('download-count').textContent = total.toLocaleString('ja-JP');
+    })
+    .catch(function () {
+      document.getElementById('download-count').textContent = '―';
+    });
+
+  // ===== ダウンロードクリックの解析イベント送信 =====
+  // Vercel Analytics（window.va）と Google Analytics（gtag）の両方へ
+  // 「download」イベントとして送ります。どちらか未設定でもエラーになりません。
+  function trackDownload(which) {
+    const data = Object.assign({ version: RELEASE_TAG, file: 'creeper_vehicles.mcaddon', link: which }, utm);
+    if (typeof window.va === 'function') {
+      window.va('event', { name: 'download', data: data });
+    }
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'download', data);
+    }
+  }
+  btnDownload.addEventListener('click', function () { trackDownload('github_release'); });
+  linkFallback.addEventListener('click', function () { trackDownload('site_fallback'); });
+</script>
+</body>
+</html>
