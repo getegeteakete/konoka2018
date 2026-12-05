@@ -103,7 +103,31 @@
   }
   .steps ol { padding-left: 22px; }
   .steps li { margin: 8px 0; }
+  .steps ul { padding-left: 20px; margin: 6px 0; }
+  .steps h3 { font-size: 17px; margin: 22px 0 8px; color: var(--green-light); }
+  .steps h3:first-child { margin-top: 0; }
   .note { color: var(--muted); font-size: 13px; margin-top: 12px; }
+  .cmd-list { display: flex; flex-direction: column; gap: 10px; margin: 12px 0; }
+  .cmd-row {
+    display: flex; align-items: stretch; gap: 8px; flex-wrap: wrap;
+  }
+  .cmd-label { width: 100%; font-size: 14px; font-weight: 700; }
+  .cmd {
+    flex: 1 1 320px; display: flex; align-items: center;
+    background: #0a0f08; border: 1px solid var(--green-dark); border-radius: 8px;
+    padding: 10px 12px; overflow-x: auto;
+  }
+  .cmd code {
+    font-family: "SFMono-Regular", Consolas, "Courier New", monospace;
+    font-size: 14px; white-space: nowrap; color: #d9ffd0;
+  }
+  .btn-copy {
+    flex: 0 0 auto; padding: 10px 18px; border: none; border-radius: 8px;
+    background: var(--green); color: #0c1408; font-size: 14px; font-weight: 800;
+    cursor: pointer;
+  }
+  .btn-copy:active { transform: translateY(2px); }
+  .btn-copy.copied { background: var(--green-light); }
   footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 56px; }
 </style>
 </head>
@@ -183,6 +207,81 @@
     ※ 飛行機・飛行船・気球の上下操作の感覚は、機種やバージョンで少し変わることがあります。</p>
   </div>
 
+  <h2>使い方（パソコン版）</h2>
+  <div class="steps">
+    <h3>1. ワールドで使えるようにする</h3>
+    <ol>
+      <li>上のボタンからダウンロードした <strong>creeper_vehicles.mcaddon</strong> を開く → マイクラが起動して「インポート開始」と表示されれば取り込み成功です（インストールはこれで終わりですが、このままではまだ出てきません）</li>
+      <li>マイクラのタイトル画面で「遊ぶ」→「新しく作る」→「世界を新しく作成」を選ぶ</li>
+      <li>左メニューの「アドオン」を開き、「リソースパック」で <strong>Creeper Vehicles</strong> を選んで「有効化」する</li>
+      <li>続いて「ビヘイビアパック」でも <strong>Creeper Vehicles</strong> を「有効化」する<br>
+        <strong>※ リソースパックとビヘイビアパックの両方を有効化しないと使えません。</strong></li>
+      <li>ゲームモードを<strong>クリエイティブ</strong>にする。コマンドで呼び出したい場合は、設定の「チートの実行」も<strong>ON</strong>にする</li>
+      <li>「作成」を押してワールドに入る</li>
+    </ol>
+    <p class="note">※ すでにあるワールドで使う場合は、ワールド一覧でそのワールドの右にある鉛筆マーク（編集）から開くと、同じように「アドオン」で両方のパックを有効化できます。</p>
+
+    <h3>2. コマンドで呼び出す（一番確実な出し方）</h3>
+    <p>ワールドに入ったら、キーボードの <strong>Tキー</strong> でチャットを開き、下のコマンドを貼り付けて Enter を押すと、目の前に出現します。各コマンド横の「コピー」ボタンでそのままコピーできます。</p>
+    <div class="cmd-list">
+      <div class="cmd-row">
+        <span class="cmd-label">🚗 クリーパー号（車）</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_car ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_car ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">✈️ クリーパー飛行機</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_plane ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_plane ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎈 クリーパー飛行船</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_airship ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_airship ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🪂 クリーパー気球</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_balloon ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_balloon ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🤖 クリーパーロボット</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_robot ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_robot ~ ~ ~">コピー</button>
+      </div>
+    </div>
+
+    <h3>3. スポーンエッグで出す方法</h3>
+    <ol>
+      <li>クリエイティブモードで <strong>Eキー</strong> を押してインベントリを開く</li>
+      <li>「スポーンエッグ」の欄（または検索）で「<strong>クリーパー号</strong>」と検索する</li>
+      <li>出てきたスポーンエッグを持って、地面をクリックすると出現します（飛行機・飛行船・気球・ロボットも同じ手順です）</li>
+    </ol>
+
+    <h3>4. 乗り方・遊び方</h3>
+    <ul>
+      <li><strong>車・飛行機・飛行船・気球：</strong>近づいて<strong>右クリック</strong>すると乗れます。乗った状態で移動キー（WASD）で運転・操縦します。飛行機・飛行船・気球は空を飛べます。</li>
+      <li><strong>ロボット：</strong>火薬を持って右クリックするとテイム（仲間化）できます。テイムすると、自動で歩いてついてきます。</li>
+    </ul>
+
+    <h3>困ったとき</h3>
+    <ul>
+      <li><strong>アドオン（パック）が出てこない：</strong>ワールド設定の「アドオン」で、リソースパックとビヘイビアパックの<strong>両方</strong>が「有効化」になっているか確認してください。片方だけでは出てきません。</li>
+      <li><strong>コマンドが使えない：</strong>そのワールドの設定で「チートの実行」が OFF になっています。ワールド設定で ON にしてください（既存ワールドは鉛筆マークの編集画面から変更できます）。</li>
+      <li><strong>スポーンエッグが見つからない：</strong>ゲームモードがクリエイティブになっているか確認してください。サバイバルではスポーンエッグは出てきません。先にコマンドでの呼び出しを試すのが確実です。</li>
+    </ul>
+  </div>
+
+  <h2>使い方（スマホ版・かんたん）</h2>
+  <div class="steps">
+    <ol>
+      <li>ダウンロードした <strong>creeper_vehicles.mcaddon</strong> をタップして開く → マイクラが起動してインポートされます</li>
+      <li>ワールドを新規作成（または既存ワールドの設定を開く）</li>
+      <li>「リソースパック」と「ビヘイビアパック」の<strong>両方</strong>で Creeper Vehicles を有効化する</li>
+      <li>ゲームモードを<strong>クリエイティブ</strong>にしてワールドに入り、スポーンエッグから呼び出して遊ぶ（コマンドを使う場合は「チートの実行」も ON にしてください）</li>
+    </ol>
+  </div>
+
   <footer>
     konoka2018 ― クリーパー乗り物セット v1.2<br>
     本アドオンは非公式のファンメイド作品です。Minecraft 公式製品ではありません。
@@ -251,6 +350,39 @@
   }
   btnDownload.addEventListener('click', function () { trackDownload('github_release'); });
   linkFallback.addEventListener('click', function () { trackDownload('site_fallback'); });
+
+  // ===== 召喚コマンドのコピーボタン =====
+  // 「使い方」セクションの各コマンドを、クリック1回でクリップボードへコピーします。
+  document.querySelectorAll('.btn-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const text = btn.getAttribute('data-cmd');
+      function done() {
+        const original = btn.textContent;
+        btn.textContent = 'コピーしました ✓';
+        btn.classList.add('copied');
+        setTimeout(function () {
+          btn.textContent = original;
+          btn.classList.remove('copied');
+        }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text); done(); });
+      } else {
+        fallbackCopy(text);
+        done();
+      }
+    });
+  });
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
 </script>
 </body>
 </html>
