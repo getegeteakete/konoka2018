@@ -97,6 +97,18 @@
   .item .body { padding: 14px 16px 18px; }
   .item h3 { font-size: 18px; margin-bottom: 6px; }
   .item p { color: var(--muted); font-size: 14px; }
+  .item ul { color: var(--muted); font-size: 13px; padding-left: 18px; margin: 8px 0 4px; }
+  .item ul li { margin: 3px 0; }
+  .btn-pf {
+    display: inline-block; width: 100%; text-align: center; margin-top: 12px;
+    padding: 12px 16px; border-radius: 10px;
+    background: linear-gradient(180deg, var(--green-light), var(--green));
+    color: #0c1408; font-size: 16px; font-weight: 800;
+    text-decoration: none; box-shadow: 0 4px 0 var(--green-dark);
+  }
+  .btn-pf:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--green-dark); }
+  .pf-fallback { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: center; }
+  .pf-fallback a { color: var(--muted); }
   .steps {
     background: var(--card); border-radius: 14px; padding: 20px 22px;
     border: 1px solid #2c3d26;
@@ -538,6 +550,83 @@
     ※ 観覧車は静止した造形です（バニラの仕組みでは回せないため）。クレーンゲームは眺める造形で、実際に掴むことはできません。ダンスショー会場に音楽はありません。<br>
     ※ v2.1から難易度が<strong>イージー</strong>になりました。地上は昼で固定なので安全ですが、暗い地下では敵が出ます。<br>
     ※ ワールドに入っているアドオンは v1.10 版です。</p>
+  </div>
+
+  <h2>🎋 マーケットプレイス申請用ポートフォリオ（和風ファンタジー3部作）</h2>
+  <p>こちらは、<strong>Minecraft マーケットプレイス パートナープログラムへの申請</strong>のために制作した、和風ファンタジーを共通テーマにした<strong>オリジナルコンテンツ3作品</strong>です。ワールド・スキンパック・アドオンの3点をセットで作りました。どれも無料で試せます。</p>
+  <div class="grid">
+    <div class="item">
+      <img src="img/pf_world.webp" alt="妖怪温泉街（ワールド）のキーアート">
+      <div class="body">
+        <h3>⛩️ 妖怪温泉街（ワールド）</h3>
+        <p>神社と温泉旅館、提灯の商店街が広がる和風ファンタジーの街を探索できるワールド。妖怪たちが暮らすエリアや川と滝もあり、歩くだけで日本の昔話の世界に入り込めます。</p>
+        <ul>
+          <li>神社エリア（朱い大鳥居・石灯籠の参道・本殿・狛犬・桜）</li>
+          <li>内装つき旅館3棟＋大浴場・源泉タワー・足湯</li>
+          <li>商店街7軒（団子屋・食堂・土産物屋など、各店に店主の村人）</li>
+          <li>竹林の妖怪エリアと月見台、川・木橋・滝</li>
+          <li>建造物20棟超・村人14人。クリエイティブ／昼固定、スポーンは中央広場</li>
+        </ul>
+        <!-- ポートフォリオ・ワールドのダウンロードボタン：GitHub Releases（getegeteakete/konoka2018, タグ portfolio-world-v1）のアセット -->
+        <a class="btn-pf"
+           href="https://github.com/getegeteakete/konoka2018/releases/download/portfolio-world-v1/yokai_onsen_town.mcworld"
+           download>⬇ ワールドをダウンロードする（無料）</a>
+        <p class="file-info">ファイル：yokai_onsen_town.mcworld（約114KB）</p>
+        <p class="pf-fallback">うまくダウンロードできない場合は
+          <a href="yokai_onsen_town.mcworld" download>こちら（予備リンク）</a>
+          からどうぞ。</p>
+      </div>
+    </div>
+    <div class="item">
+      <img src="img/pf_skins.webp" alt="妖怪温泉街スキンパックのキーアート">
+      <div class="body">
+        <h3>👘 妖怪温泉街スキンパック</h3>
+        <p>狐の巫女、河童、天狗、雪女など、日本の妖怪をモチーフにしたオリジナルスキン10体のセット。市松模様や亀甲、雪結晶などの柄と小物まで、1体ずつ丁寧に描き込んでいます。</p>
+        <ul>
+          <li>スキン10体：狐の巫女／河童／天狗／雪女／狸の商人／猫又／鬼の力士／提灯お化けの子／座敷童／ぬらりひょん</li>
+          <li>スリム体型とクラシック体型の両方を収録</li>
+          <li>標準の64×64形式で、そのまま使えます</li>
+        </ul>
+        <!-- ポートフォリオ・スキンパックのダウンロードボタン：GitHub Releases（getegeteakete/konoka2018, タグ portfolio-skins-v1）のアセット -->
+        <a class="btn-pf"
+           href="https://github.com/getegeteakete/konoka2018/releases/download/portfolio-skins-v1/yokai_skins.mcpack"
+           download>⬇ スキンパックをダウンロードする（無料）</a>
+        <p class="file-info">ファイル：yokai_skins.mcpack（約34KB）</p>
+        <p class="pf-fallback">うまくダウンロードできない場合は
+          <a href="yokai_skins.mcpack" download>こちら（予備リンク）</a>
+          からどうぞ。</p>
+      </div>
+    </div>
+    <div class="item">
+      <img src="img/pf_addon.webp" alt="妖怪フレンズ（アドオン）のキーアート">
+      <div class="body">
+        <h3>🦊 妖怪フレンズ（アドオン）</h3>
+        <p>キツネ、カッパ、タヌキ、ちょうちんおばけ、ざしきわらし——オリジナルの妖怪5種がワールドに暮らし始めるアドオン。狐のお面、三色だんご、光る行灯の和風アイテム3点も収録。</p>
+        <ul>
+          <li>妖怪5種：キツネ（手なずけると相棒に）／カッパ（陸と水を行き来）／タヌキ／ちょうちんおばけ（夜に発光）／ざしきわらし</li>
+          <li>和風アイテム3点：キツネのお面（着用）／三色だんご（置物）／あんどん（光る行灯）</li>
+          <li>全妖怪に専用モデル・テクスチャ・アニメーション。スポーンエッグと召喚コマンド対応</li>
+        </ul>
+        <!-- ポートフォリオ・アドオンのダウンロードボタン：GitHub Releases（getegeteakete/konoka2018, タグ portfolio-addon-v1）のアセット -->
+        <a class="btn-pf"
+           href="https://github.com/getegeteakete/konoka2018/releases/download/portfolio-addon-v1/yokai_friends.mcaddon"
+           download>⬇ アドオンをダウンロードする（無料）</a>
+        <p class="file-info">ファイル：yokai_friends.mcaddon（約40KB）</p>
+        <p class="pf-fallback">うまくダウンロードできない場合は
+          <a href="yokai_friends.mcaddon" download>こちら（予備リンク）</a>
+          からどうぞ。</p>
+      </div>
+    </div>
+  </div>
+  <div class="steps">
+    <h3>ポートフォリオ3作品の入れ方</h3>
+    <ol>
+      <li><strong>妖怪温泉街（.mcworld）</strong>：ダウンロードした <strong>yokai_onsen_town.mcworld</strong> を開く → Minecraftが起動してワールドが追加されます。「遊ぶ」→ ワールド一覧の「YokaiOnsen」を選べばそのまま遊べます</li>
+      <li><strong>妖怪温泉街スキンパック（.mcpack）</strong>：ダウンロードした <strong>yokai_skins.mcpack</strong> を開く → スキンパックがインポートされます。タイトル画面の「更衣室」から10体のスキンを選べます</li>
+      <li><strong>妖怪フレンズ（.mcaddon）</strong>：ダウンロードした <strong>yokai_friends.mcaddon</strong> を開く → アドオンがインポートされます。ワールドを新規作成（または既存ワールドの設定を開く）して、「リソースパック」と「ビヘイビアパック」の両方で妖怪フレンズを有効化してください</li>
+    </ol>
+    <p class="note">※ 3作品はすべて、キャラクター・モデル・テクスチャを自作したオリジナルコンテンツです。<br>
+    ※ スマホ版も同じ手順で、ダウンロードしたファイルをタップしてMinecraftで開けば取り込めます。</p>
   </div>
 
   <h2>入れ方（導入方法）</h2>
