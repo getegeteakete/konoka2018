@@ -2410,7 +2410,7 @@
   linkFallback.href = withUtm(linkFallback.href);
 
   // ===== ダウンロード数の表示（GitHub Releases の download_count） =====
-  // GitHub API から Release (v1.27) の全アセットの download_count を合計して表示します。
+  // GitHub API から Release (v1.44) の全アセットの download_count を合計して表示します。
   // 取得に失敗した場合は「―」のままにして、ページは壊れません。
   fetch(RELEASE_API_URL, {
     headers: { 'Accept': 'application/vnd.github+json' }
