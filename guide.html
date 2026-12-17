@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>入れ方・使い方 | konoka2018</title>
+<meta name="description" content="マイクラ統合版アドオンの入れ方（PC・スマホ）、使い方、前のバージョンからの更新方法。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://konoka2018.vercel.app/guide.html">
+<meta property="og:title" content="入れ方・使い方 | konoka2018">
+<meta property="og:description" content="マイクラ統合版アドオンの入れ方（PC・スマホ）、使い方、前のバージョンからの更新方法。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://konoka2018.vercel.app/guide.html">
+<meta property="og:image" content="https://konoka2018.vercel.app/img/stickerbook.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="入れ方・使い方 | konoka2018">
+<meta name="twitter:description" content="マイクラ統合版アドオンの入れ方（PC・スマホ）、使い方、前のバージョンからの更新方法。">
+<meta name="twitter:image" content="https://konoka2018.vercel.app/img/stickerbook.webp">
+<script>
+  const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+  if (GA_MEASUREMENT_ID && !GA_MEASUREMENT_ID.includes('XXXX')) {
+    const gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+    document.head.appendChild(gaScript);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_MEASUREMENT_ID);
+  }
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
+<style>
+  :root {
+    --green: #3fae2a;
+    --green-dark: #2b7a1d;
+    --green-light: #7ed957;
+    --bg: #10160e;
+    --card: #1c2618;
+    --text: #f2f7ee;
+    --muted: #b9c9b0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px 64px; }
+  header {
+    text-align: center;
+    padding: 48px 16px 24px;
+  }
+  .site-name {
+    font-size: 14px; letter-spacing: .35em; color: var(--green-light);
+    text-transform: uppercase; margin-bottom: 8px;
+  }
+  h1 { font-size: clamp(26px, 6vw, 42px); line-height: 1.3; }
+  .lead { color: var(--muted); margin-top: 12px; font-size: clamp(14px, 3.8vw, 17px); }
+  .version {
+    display: inline-block; margin-top: 14px; padding: 2px 14px;
+    border: 1px solid var(--green); border-radius: 999px;
+    color: var(--green-light); font-size: 14px;
+  }
+  .download-box {
+    text-align: center; margin: 28px auto 8px; padding: 28px 16px;
+    background: var(--card); border: 2px solid var(--green-dark); border-radius: 16px;
+  }
+  .download-count { font-size: 18px; margin-bottom: 14px; }
+  .download-count strong { color: var(--green-light); font-size: 24px; }
+  .btn-download {
+    display: inline-block; width: min(520px, 100%);
+    padding: 18px 24px; border-radius: 12px;
+    background: linear-gradient(180deg, var(--green-light), var(--green));
+    color: #0c1408; font-size: clamp(18px, 5vw, 22px); font-weight: 800;
+    text-decoration: none; box-shadow: 0 6px 0 var(--green-dark);
+  }
+  .btn-download:active { transform: translateY(3px); box-shadow: 0 3px 0 var(--green-dark); }
+  .fallback { margin-top: 14px; font-size: 13px; color: var(--muted); }
+  .fallback a { color: var(--muted); }
+  .file-info { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  h2 { font-size: clamp(20px, 5vw, 26px); margin: 44px 0 16px; text-align: center; }
+  .grid {
+    display: grid; gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .item {
+    background: var(--card); border-radius: 14px; overflow: hidden;
+    border: 1px solid #2c3d26;
+  }
+  .item img { width: 100%; height: 190px; object-fit: cover; display: block; }
+  .item .body { padding: 14px 16px 18px; }
+  .item h3 { font-size: 18px; margin-bottom: 6px; }
+  .item p { color: var(--muted); font-size: 14px; }
+  .item ul { color: var(--muted); font-size: 13px; padding-left: 18px; margin: 8px 0 4px; }
+  .item ul li { margin: 3px 0; }
+  .btn-pf {
+    display: inline-block; width: 100%; text-align: center; margin-top: 12px;
+    padding: 12px 16px; border-radius: 10px;
+    background: linear-gradient(180deg, var(--green-light), var(--green));
+    color: #0c1408; font-size: 16px; font-weight: 800;
+    text-decoration: none; box-shadow: 0 4px 0 var(--green-dark);
+  }
+  .btn-pf:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--green-dark); }
+  .pf-fallback { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: center; }
+  .pf-fallback a { color: var(--muted); }
+  .steps {
+    background: var(--card); border-radius: 14px; padding: 20px 22px;
+    border: 1px solid #2c3d26;
+  }
+  .steps ol { padding-left: 22px; }
+  .steps li { margin: 8px 0; }
+  .steps ul { padding-left: 20px; margin: 6px 0; }
+  .steps h3 { font-size: 17px; margin: 22px 0 8px; color: var(--green-light); }
+  .steps h3:first-child { margin-top: 0; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 12px; }
+  .cmd-list { display: flex; flex-direction: column; gap: 10px; margin: 12px 0; }
+  .cmd-row {
+    display: flex; align-items: stretch; gap: 8px; flex-wrap: wrap;
+  }
+  .cmd-label { width: 100%; font-size: 14px; font-weight: 700; }
+  .cmd {
+    flex: 1 1 320px; display: flex; align-items: center;
+    background: #0a0f08; border: 1px solid var(--green-dark); border-radius: 8px;
+    padding: 10px 12px; overflow-x: auto;
+  }
+  .cmd code {
+    font-family: "SFMono-Regular", Consolas, "Courier New", monospace;
+    font-size: 14px; white-space: nowrap; color: #d9ffd0;
+  }
+  .btn-copy {
+    flex: 0 0 auto; padding: 10px 18px; border: none; border-radius: 8px;
+    background: var(--green); color: #0c1408; font-size: 14px; font-weight: 800;
+    cursor: pointer;
+  }
+  .btn-copy:active { transform: translateY(2px); }
+  .btn-copy.copied { background: var(--green-light); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 56px; }
+
+  .site-nav{position:sticky;top:0;z-index:10;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px 8px;background:rgba(16,22,14,.96);border-bottom:1px solid #2c3d26}
+  .site-nav a{color:var(--text);text-decoration:none;padding:8px 14px;border:1px solid var(--green-dark);border-radius:999px;font-weight:700;font-size:14px}
+  .site-nav a:hover,.site-nav a[aria-current="page"]{background:var(--green);color:#0c1408}
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="サイト内ナビゲーション"><a href="index.html">トップ</a><a href="creeper.html">クリーパー</a><a href="stylish.html">おしゃれ</a><a href="portfolio.html">ポートフォリオ</a><a href="guide.html" aria-current="page">使い方</a></nav>
+<div class="wrap">
+
+  <header><div class="site-name">konoka2018</div><h1>入れ方・使い方</h1>
+  <p class="lead">PC／スマホでの入れ方、使い方、更新方法。<a href="index.html" style="color:var(--green-light)">ダウンロードはトップページから</a>。</p></header>
+  <h2>入れ方（導入方法）</h2>
+  <div class="steps">
+    <ol>
+      <li>上のボタンから <strong>creeper_vehicles.mcaddon</strong> をダウンロードする</li>
+      <li>ダウンロードしたファイルを開く → マイクラが起動して「インポート開始」と表示されれば取り込み成功</li>
+      <li>ワールドを新規作成（または既存ワールドの設定を開く）</li>
+      <li>「リソースパック」と「ビヘイビアパック」の両方で、クリーパー乗り物セットを有効化する</li>
+      <li>クリエイティブモードでスポーンエッグ（検索で「クリーパー」）から323種を呼び出して遊ぶ。防具45点はインベントリの「装備」欄にあります</li>
+    </ol>
+    <p class="note">※ Switchではファイルを直接開けないため、スマホ／PCで取り込んだワールド経由で遊んでください。<br>
+    ※ 飛行機・飛行船・気球の上下操作の感覚は、機種やバージョンで少し変わることがあります。</p>
+  </div>
+
+  <h2>使い方（パソコン版）</h2>
+  <div class="steps">
+    <h3>1. ワールドで使えるようにする</h3>
+    <ol>
+      <li>上のボタンからダウンロードした <strong>creeper_vehicles.mcaddon</strong> を開く → マイクラが起動して「インポート開始」と表示されれば取り込み成功です（インストールはこれで終わりですが、このままではまだ出てきません）</li>
+      <li>マイクラのタイトル画面で「遊ぶ」→「新しく作る」→「世界を新しく作成」を選ぶ</li>
+      <li>左メニューの「アドオン」を開き、「リソースパック」で <strong>Creeper Vehicles</strong> を選んで「有効化」する</li>
+      <li>続いて「ビヘイビアパック」でも <strong>Creeper Vehicles</strong> を「有効化」する<br>
+        <strong>※ リソースパックとビヘイビアパックの両方を有効化しないと使えません。</strong></li>
+      <li>ゲームモードを<strong>クリエイティブ</strong>にする。コマンドで呼び出したい場合は、設定の「チートの実行」も<strong>ON</strong>にする</li>
+      <li>「作成」を押してワールドに入る</li>
+    </ol>
+    <p class="note">※ すでにあるワールドで使う場合は、ワールド一覧でそのワールドの右にある鉛筆マーク（編集）から開くと、同じように「アドオン」で両方のパックを有効化できます。</p>
+
+    <h3>2. コマンドで呼び出す（一番確実な出し方）</h3>
+    <p>ワールドに入ったら、キーボードの <strong>Tキー</strong> でチャットを開き、下のコマンドを貼り付けて Enter を押すと、目の前に出現します。各コマンド横の「コピー」ボタンでそのままコピーできます。</p>
+    <div class="cmd-list">
+      <div class="cmd-row">
+        <span class="cmd-label">🚗 クリーパー号（車）</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_car ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_car ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">✈️ クリーパー飛行機</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_plane ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_plane ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎈 クリーパー飛行船</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_airship ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_airship ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🪂 クリーパー気球</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_balloon ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_balloon ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🤖 クリーパーロボット</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_robot ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_robot ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🧸 クリーパーのぬいぐるみ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_plush ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_plush ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚀 クリーパーロケット</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_rocket ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_rocket ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚁 クリーパーヘリコプター</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_helicopter ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_helicopter ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🐶 クリーパー犬</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_dog ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_dog ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎒 クリーパーバックパック</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_backpack ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_backpack ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">📱 クリーパースマホ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_phone ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_phone ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">📟 クリーパーiPad</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_tablet ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_tablet ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">📚 クリーパー机</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_desk ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_desk ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">⌨️ クリーパーキーボード</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_keyboard ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_keyboard ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🖱️ クリーパーマウス</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_mouse ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_mouse ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚤 クリーパークルーザー</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_cruiser ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_cruiser ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🐳 クリーパー潜水艦</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_submarine ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_submarine ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🪑 クリーパーチェア</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_chair ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_chair ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🟩 クリーパークッション</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_cushion ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_cushion ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛏️ クリーパーベッド</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bed ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bed ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">📺 クリーパーテレビ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_tv ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_tv ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🧊 クリーパー冷蔵庫</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_fridge ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_fridge ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🍳 クリーパーキッチン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_kitchen ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_kitchen ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🍽️ クリーパー食卓</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_dining_table ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_dining_table ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛋️ クリーパーソファー</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_sofa ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_sofa ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🟩 クリーパー絨毯</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_rug ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_rug ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🔥 クリーパー暖炉</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_fireplace ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_fireplace ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🌀 クリーパー扇風機</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_fan ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_fan ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎈 クリーパーバルーン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_party_balloon ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_party_balloon ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">☂️ クリーパー傘</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_umbrella ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_umbrella ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎅 クリーパーサンタ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_santa ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_santa ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🦌 クリーパートナカイ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_reindeer ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_reindeer ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛷 クリーパーそり</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_sleigh ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_sleigh ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">💫 まわりを回るクリーパー人形</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_orbit ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_orbit ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">💥 四次元大砲</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_cannon ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_cannon ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🍽️ クリーパーのお皿</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_plate ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_plate ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛟 クリーパー浮き輪</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_float_ring ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_float_ring ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚲 クリーパー自転車</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bicycle ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bicycle ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛹 クリーパースケートボード</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_skateboard ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_skateboard ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">💡 クリーパーランプ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_lamp ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_lamp ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎏 クリーパーのぼり旗</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_flag ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_flag ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">⛺ クリーパーテント</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_tent ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_tent ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">📮 クリーパーポスト</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_post ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_post ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🗑️ クリーパーゴミ箱</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_trash ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_trash ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🏍️ クリーパーバイク</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bike ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bike ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🌊 クリーパージェットスキー</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_jetski ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_jetski ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🕰️ クリーパー時計</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_clock ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_clock ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">📻 クリーパーラジオ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_radio ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_radio ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🪴 クリーパー植木鉢</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_flowerpot ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_flowerpot ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛁 クリーパー浴槽</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bathtub ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bathtub ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🪑 クリーパー風呂椅子</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bath_stool ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bath_stool ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🪣 クリーパー桶</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bath_bucket ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bath_bucket ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚿 クリーパーシャワー</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_shower ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_shower ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🦆 クリーパーお風呂アヒル</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bath_duck ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bath_duck ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">👛 クリーパー財布ポーチ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_wallet_pouch ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_wallet_pouch ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🍿 クリーパーポップコーンマシン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_popcorn_machine ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_popcorn_machine ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🤸 クリーパートランポリン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_trampoline ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_trampoline ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🧺 クリーパーレジャーシート</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_picnic_sheet ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_picnic_sheet ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎮 クリーパーゲーム機</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_game_console ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_game_console ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🥤 クリーパー自動販売機</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_vending_machine ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_vending_machine ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎰 クリーパーガチャマシン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_gacha ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_gacha ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🏧 クリーパーATM</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_atm ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_atm ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚲 クリーパー一輪車</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_unicycle ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_unicycle ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛺 クリーパー三輪車</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_tricycle ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_tricycle ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛴 クリーパーキックボード</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_kickboard ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_kickboard ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛷 クリーパー雪そり</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_sled ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_sled ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🧊 クリーパー収納冷蔵庫</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_fridge_storage ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_fridge_storage ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🫧 クリーパー洗濯機</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_washer ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_washer ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🤖 クリーパー掃除ロボット</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_cleaner_bot ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_cleaner_bot ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🏖️ クリーパーハンモック</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_hammock ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_hammock ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🍖 クリーパーBBQグリル</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bbq_grill ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bbq_grill ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🧊 クリーパークーラーボックス</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_cooler_box ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_cooler_box ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚐 クリーパーキャンピングカー</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_camper ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_camper ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚒 クリーパー消防車</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_fire_truck ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_fire_truck ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🍊 クリーパーこたつ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_kotatsu ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_kotatsu ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">📚 クリーパー本棚</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bookshelf ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bookshelf ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">❄️ クリーパーエアコン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_aircon ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_aircon ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">💻 クリーパーノートPC</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_laptop ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_laptop ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🪴 クリーパー観葉植物</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_plant ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_plant ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🍽️ クリーパー食器棚</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_cupboard ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_cupboard ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">⏰ クリーパー目覚まし時計</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_alarm_clock ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_alarm_clock ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚌 クリーパーバス</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_bus ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_bus ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚧 クリーパーミキサー車</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_mixer ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_mixer ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">⚡ クリーパー電子レンジ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_microwave ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_microwave ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🍚 クリーパー炊飯器</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_rice_cooker ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_rice_cooker ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">💧 クリーパー加湿器</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_humidifier ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_humidifier ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎹 クリーパーピアノ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_piano ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_piano ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">📦 クリーパー宅配ボックス</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_delivery_box ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_delivery_box ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">⚖️ クリーパー体重計</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_scale ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_scale ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛌 クリーパー寝袋</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_sleeping_bag ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_sleeping_bag ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🧳 クリーパースーツケース</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_suitcase ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_suitcase ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚜 クリーパートラクター</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_tractor ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_tractor ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🏗️ クリーパーフォークリフト</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_forklift ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_forklift ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🔥 クリーパーオーブン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_oven ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_oven ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">☕ クリーパーコーヒーメーカー</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_coffee_maker ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_coffee_maker ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🥁 クリーパー太鼓</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_drum ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_drum ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🔭 クリーパー望遠鏡</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_telescope ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_telescope ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🌏 クリーパー地球儀</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_globe ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_globe ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🐠 クリーパー水槽</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_aquarium ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_aquarium ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🦒 クリーパーキリン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_giraffe ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_giraffe ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🐘 クリーパーぞう</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_elephant ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_elephant ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🐧 クリーパーペンギン</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_penguin ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_penguin ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🦉 クリーパーフクロウ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_owl ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_owl ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🐢 クリーパーカメ</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_turtle ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_turtle ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛸 クリーパーUFO（円盤型）</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_ufo ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_ufo ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛸 クリーパー大型UFO（円盤型）</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_ufo_large ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_ufo_large ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🛸 クリーパーUFO（葉巻型）</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_ufo_cigar ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_ufo_cigar ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">⛵ クリーパー帆船</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_sailing_ship ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_sailing_ship ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎡 クリーパーミニ観覧車</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_ferris_wheel ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_ferris_wheel ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🚰 クリーパーシンク</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_sink ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_sink ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">💡 クリーパーシャンデリア</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_chandelier ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_chandelier ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🔔 クリーパードアベル</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_doorbell ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_doorbell ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🎐 クリーパー風鈴</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_wind_chime ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_wind_chime ~ ~ ~">コピー</button>
+      </div>
+      <div class="cmd-row">
+        <span class="cmd-label">🗄️ クリーパー掃除ロッカー</span>
+        <span class="cmd"><code>/summon creepervehicles:creeper_cleaning_locker ~ ~ ~</code></span>
+        <button type="button" class="btn-copy" data-cmd="/summon creepervehicles:creeper_cleaning_locker ~ ~ ~">コピー</button>
+      </div>
+    </div>
+
+    <h3>3. スポーンエッグで出す方法</h3>
+    <ol>
+      <li>クリエイティブモードで <strong>Eキー</strong> を押してインベントリを開く</li>
+      <li>「スポーンエッグ」の欄（または検索）で「<strong>クリーパー号</strong>」と検索する</li>
+      <li>出てきたスポーンエッグを持って、地面をクリックすると出現します（飛行機・飛行船・気球・ロボット・ぬいぐるみ・ロケット・ヘリコプター・犬・バックパック・スマホ・iPad・机・キーボード・マウス・椅子・クッション・ベッド・テレビ・冷蔵庫・キッチン・食卓・ソファー・絨毯・暖炉・扇風機・バルーン・傘・クルーザー・潜水艦・サンタ・トナカイ・そり・まわりを回る人形・四次元大砲も同じ手順です）</li>
+    </ol>
+
+    <h3>4. 乗り方・遊び方</h3>
+    <ul>
+      <li><strong>車・飛行機・飛行船・気球・ロケット：</strong>近づいて<strong>右クリック</strong>すると乗れます。乗った状態で移動キー（WASD）で運転・操縦します。飛行機・飛行船・気球は空を飛べて、ロケットは飛行系で一番速く、空高くまで飛べます。</li>
+      <li><strong>ヘリコプター：</strong>近づいて<strong>右クリック</strong>すると乗れます（3人乗り）。ローターが回って空を飛べます。乗った状態で移動キー（WASD）で操縦します。</li>
+      <li><strong>ロボット：</strong>火薬を持って右クリックするとテイム（仲間化）できます。テイムすると、自動で歩いてついてきます。</li>
+      <li><strong>ぬいぐるみ：</strong>乗るものではなく、置いて飾るアイテムです。好きな場所に出して置いてください。</li>
+      <li><strong>クリーパー犬：</strong>骨を持って右クリックするとテイム（仲間化）できます。テイムした犬は飼い主についてきて、しっぽを振ります。犬を触ると（右クリックで）おすわり／立つの切り替えができます。</li>
+      <li><strong>バックパック・スマホ・iPad：</strong>乗るものではなく、置いて飾るグッズです。好きな場所に出してお部屋に飾ってください。スマホとiPadは画面が光って表示されます。</li>
+      <li><strong>机：</strong>置いて飾る家具です。椅子は「クリーパーチェア」として別アイテムになりました。<strong>※机の上に物を置くことはマイクラの仕様でできません</strong>（天板の本や鉛筆立ては飾りです）。</li>
+      <li><strong>置き物の向き：</strong>家具・グッズは、置いた瞬間に向きが90度単位でピタッと真っ直ぐに揃います。斜めに置けてしまうことはありません。</li>
+      <li><strong>椅子・クッション・ソファー：</strong>近づいて<strong>右クリック</strong>すると座れます。ソファーは2人まで座れます。</li>
+      <li><strong>ベッド・冷蔵庫・キッチン・食卓・絨毯・テレビ・暖炉・扇風機：</strong>お部屋に置く家具です。ベッドは飾り用で眠る機能はありませんが、右クリックで上に座れます。冷蔵庫の扉は開きません。テレビの画面と暖炉の炎は光って表示され（暖炉は見た目のみ）、扇風機は羽根が回ります。絨毯は平らなので上を歩けます。</li>
+      <li><strong>バルーン：</strong>紐で浮かぶ飾りです。<strong>右クリック</strong>で紐を離すと、空へ飛んでいきます。</li>
+      <li><strong>キーボード・マウス：</strong>机のそばに置いて飾るグッズです。家具と同じく、置いた瞬間に向きが90度単位で真っ直ぐに揃います。</li>
+      <li><strong>傘：</strong>手に持つアイテムです（開いた傘／閉じた傘の2種類）。手に持って<strong>右クリック</strong>するたびに開く／閉じるが切り替わります。地面に置くこともできます。</li>
+      <li><strong>防具（ヘッドバンド・キャップ・ヘッドセット・ナイトキャップ・水泳帽・パーカー・パンツ・ブーツ・浴衣（上）・浴衣（下）・パジャマ（上）・パジャマ（下）・制服（上）・制服（下）・水着（上）・水着（下））：</strong>クリエイティブの「装備」欄か上のコマンドで入手して、装備画面で着られます。頭はヘッドバンド・キャップ・ヘッドセット・ナイトキャップ・水泳帽のどれか1つです。</li>
+      <li><strong>クルーザー：</strong>水の上で近づいて<strong>右クリック</strong>すると乗れます（2人乗り）。乗った状態で移動キー（WASD）で操縦します。</li>
+      <li><strong>潜水艦：</strong>水の中で近づいて<strong>右クリック</strong>すると乗れます。乗った状態で移動キー（WASD）で操縦し、水中を上下に動けます。</li>
+      <li><strong>そり：</strong>近づいて<strong>右クリック</strong>すると乗れます（2人乗り）。空を飛べて、乗った状態で移動キー（WASD）で操縦します。後ろにはプレゼント袋が積んであります。</li>
+      <li><strong>サンタ・トナカイ：</strong>歩き回るキャラクターと動物です。乗るものではなく、出して眺めて楽しんでください。</li>
+      <li><strong>まわりを回るクリーパー人形：</strong>火薬でテイム（仲間化）できます。テイムすると、小さなクリーパー人形1体がプレイヤーの横にくっついて浮きながらついてきます。</li>
+      <li><strong>四次元大砲：</strong>アイテムを持って<strong>右クリック</strong>すると、大砲に1個ずつ入れられます。入れたら<strong>素手で右クリック</strong>すると発射です。3・2・1・0のカウントダウンのあと、入れた物が全部勢いよくポンと飛び出します。飛んだ物は着地したところで小爆発して、周りのものを吹き飛ばします。</li>
+      <li><strong>手提げバッグ：</strong>手に持って<strong>使う</strong>と、その場でカバンに乗った状態になります。そのまま<strong>インベントリを開く</strong>と27マスの中身が出てきます。乗ったまま歩くこともでき、降りるとカバンはプレイヤーに<strong>ついてきます</strong>。</li>
+      <li><strong>財布とクリーパーコイン：</strong>財布を手に持って<strong>使う</strong>と、その場で財布に乗った状態になります。そのまま<strong>インベントリを開く</strong>と9マスの中身が出てきます。クリーパーコイン（1・10・100の3種）はアイテムのまま出し入れできます。乗ったまま歩くこともでき、降りると財布はプレイヤーに<strong>ついてきます</strong>。</li>
+      <li><strong>お札：</strong>千円札・五千円札・一万円札は、手に持って<strong>右クリック</strong>するとクリーパーコインに両替できます（千円札→100コイン×10枚、五千円札→×50枚、一万円札→×100枚）。</li>
+      <li><strong>お皿：</strong>食べ物を持って<strong>右クリック</strong>するとお皿に載せられ、空の手で<strong>右クリック</strong>すると取り戻せます。</li>
+    </ul>
+
+    <h3>困ったとき</h3>
+    <ul>
+      <li><strong>アドオン（パック）が出てこない：</strong>ワールド設定の「アドオン」で、リソースパックとビヘイビアパックの<strong>両方</strong>が「有効化」になっているか確認してください。片方だけでは出てきません。</li>
+      <li><strong>コマンドが使えない：</strong>そのワールドの設定で「チートの実行」が OFF になっています。ワールド設定で ON にしてください（既存ワールドは鉛筆マークの編集画面から変更できます）。</li>
+      <li><strong>スポーンエッグが見つからない：</strong>ゲームモードがクリエイティブになっているか確認してください。サバイバルではスポーンエッグは出てきません。先にコマンドでの呼び出しを試すのが確実です。</li>
+    </ul>
+  </div>
+
+  <h2>前のバージョンから v1.49 への更新方法</h2>
+  <div class="steps">
+    <h3>更新の手順</h3>
+    <ol>
+      <li>このサイトの一番上にあるボタンから、新しい <strong>creeper_vehicles.mcaddon（v1.49）</strong> をダウンロードする</li>
+      <li>ダウンロードしたファイルを開く → マイクラが起動してインポートされます。同じアドオンの新しい版として、そのまま上書き気味に入ります</li>
+      <li><strong>同じワールドのままで更新できます。</strong>新しい版をインポートすれば、今まで遊んでいたワールドでも新しい版に切り替わり、ワールドに置いてある乗り物なども自動で新しい版になります。新しくワールドを作り直す必要はありません</li>
+      <li>もし切り替わらない場合は、そのワールドの設定（鉛筆マークの編集画面）の「アドオン」で、Creeper Vehicles を一度<strong>「無効化」</strong>してから、もう一度<strong>「有効化」</strong>してみてください</li>
+    </ol>
+    <p class="note">⚠ 大事なワールドで試す前に、ワールド一覧でそのワールドの<strong>コピー（複製）</strong>を作ってから試すのがおすすめです。コピーで問題なければ、安心して元のワールドでも更新できます。</p>
+
+    <h3>v1.15で変わったこと</h3>
+    <ul>
+      <li><strong>パジャマセットと制服セットを追加</strong>：クリーパー柄のパジャマ（上・下）＋ナイトキャップと、学ラン風の制服（上・下）が着られる防具に加わりました（防具は全13点に）</li>
+      <li><strong>財布とクリーパーコインを追加</strong>：コインは1（銅）・10（銀）・100（金）の3種。財布を右クリックするとメニューが開き、残高の確認とコインの出し入れができます。残高はプレイヤーごとに記録されます</li>
+      <li><strong>手提げバッグが地面に置けるようになり、27マスの収納がつきました</strong>：置いたバッグを右クリックすると収納が開き、しゃがみながら右クリックすると回収できます</li>
+      <li><strong>傘が手持ちアイテムになりました</strong>：開いた傘／閉じた傘を持ち替え、手に持って右クリックで開閉できます。地面に置くこともできます</li>
+      <li><strong>お皿に食べ物を載せられるようになりました</strong>：食べ物を持って右クリックで載せ、空の手で右クリックすると取り戻せます</li>
+      <li><strong>コップは手持ちアイテムのみになりました</strong>：置けるマグは廃止されました。v1.14以前にワールドへ置いた「置けるマグ」は、v1.15では消えてしまいます</li>
+      <li>収録エンティティは全37種のままでした（v1.15.1で浮き輪が加わり、全38種になりました）</li>
+    </ul>
+
+    <h3>v1.15.1で変わったこと（小変更）</h3>
+    <ul>
+      <li><strong>クリーパー浮き輪を追加</strong>：クリーパーの顔柄の、水に浮く1人乗りの浮き輪です。海・川・湖で使えます（収録エンティティは全38種になりました）</li>
+      <li><strong>制服をクリーパー×学ラン仕様に作り替え</strong>：左胸にクリーパーの顔の刺繍の紋、背中に大きな顔エンブレム、緑のボタンと、襟・袖口・ズボンに緑のラインが入りました</li>
+    </ul>
+
+    <h3>v1.15.2で変わったこと（小変更）</h3>
+    <ul>
+      <li><strong>水着セットを追加</strong>：明るい緑に白の水玉、クリーパーの顔のワンポイントが入った可愛い水着（上・下）と水泳帽の3点が、着られる防具に加わりました（防具は全16点に）</li>
+    </ul>
+
+    <h3>v1.16で変わったこと</h3>
+    <ul>
+      <li><strong>乗れる乗り物2種を追加</strong>：ペダルと車輪が回るクリーパー自転車と、立って乗るクリーパースケートボードが加わりました</li>
+      <li><strong>置けるグッズ4種を追加</strong>：顔がほんのり光って見えるランプ（周りを照らす光源ではありません）、風で揺れるのぼり旗、赤い扉のポスト、27マスの収納つきゴミ箱（壊すと中身はこぼれて、本体は戻ってきません）が加わりました</li>
+      <li><strong>中に入れるクリーパーテントを追加</strong>：寝袋入りで、入口から中に入れます。出入りしやすいように壁の当たり判定は小さめで、その代わり壁はすり抜けます</li>
+      <li><strong>クリーパー懐中電灯を追加</strong>：手に持っている間、足元に光がついてきます。夜や洞窟の探検にどうぞ</li>
+      <li><strong>スリッパとエプロンを追加</strong>：つま先にミニ顔のスリッパ（足）と、ミニ顔ポケットつきのエプロン（体）が着られる防具に加わりました</li>
+      <li>収録内容は、エンティティ全45種＋防具18点＋手持ちアイテム10点になりました</li>
+    </ul>
+
+    <h3>v1.16.1で変わったこと（小変更）</h3>
+    <ul>
+      <li><strong>お皿の盛り付けが、載せた食べ物の種類で変わるようになりました</strong>：ご飯系は白い山盛り、肉系はステーキ風、パン系、魚系、野菜・果物系、甘いもの系はケーキ風の6カテゴリで、その他の食べ物は従来の盛り付けです</li>
+      <li><strong>クリーパー食べ物7種を追加</strong>：おにぎり・カレー・サンドイッチ・串焼き・まんじゅう・プリン・アイス。実際に食べられる食べ物で、お皿に載せるとそれぞれの種類に合った盛り付けになります</li>
+    </ul>
+
+    <h3>v1.17で変わったこと</h3>
+    <ul>
+      <li><strong>乗れる乗り物2種を追加</strong>：地上の乗り物で一番速いクリーパーバイク（走行中に体が傾きます）と、水面を速く走れるクリーパージェットスキーが加わりました</li>
+      <li><strong>置けるグッズ3種を追加</strong>：針がくるくる回る時計、右クリックでメロディが鳴るラジオ（実際の音は実機で確認してください）、お部屋やお庭の彩りになる植木鉢が加わりました</li>
+      <li><strong>クリーパーシャボン玉を追加</strong>：手に持って右クリックすると泡が出ます</li>
+      <li><strong>サングラスとマスクを追加</strong>：頭に着けられる小物2点が、着られる防具に加わりました</li>
+      <li><strong>クリーパー食べ物2種を追加</strong>：ドーナツとジュースが加わり、食べ物は9種になりました</li>
+      <li>収録内容は、エンティティ全50種＋防具20点になりました</li>
+    </ul>
+
+    <h3>v1.17.1で変わったこと（小変更）</h3>
+    <ul>
+      <li><strong>クリーパーテントを大きな三角テントに作り替え</strong>：三角（Aフレーム）型で幅7×奥行き6×高さ約5ブロックとかなり大きくなり、中には寝袋2つ・ランタン・収納箱が入りました。背面には大きなクリーパーの顔プリント。入口から中に入れますが、出入りしやすいように壁の当たり判定は小さめで、その代わり壁はすり抜けます</li>
+    </ul>
+
+    <h3>v1.17.2で変わったこと（小変更）</h3>
+    <ul>
+      <li><strong>懐中電灯につける／消すの切り替えを追加</strong>：手に持って右クリックすると、光をつけたり消したりできるようになりました。消灯時はレンズが暗い見た目になります</li>
+    </ul>
+
+    <h3>v1.18で変わったこと</h3>
+    <ul>
+      <li><strong>クリーパー浴槽を追加</strong>：3×2ブロックの大きな浴槽で、お湯（水）入り。右クリックで座って浸かれます。横から歩いて入ることもできます（入りやすいように壁の当たり判定は小さめで、その代わり壁はすり抜けます）</li>
+      <li><strong>入浴グッズ4種を追加</strong>：座れる風呂椅子、桶、右クリックで水滴が出たり止まったりするシャワー（水滴の見え方は実機で確認してください）、水に浮くお風呂アヒルが加わりました</li>
+      <li><strong>シャンプーハットとバスタオルを追加</strong>：頭に着けるシャンプーハットと、体に巻くバスタオルが着られる防具に加わりました</li>
+      <li><strong>クリーパー石鹸を追加</strong>：手に持って右クリックすると泡が出る、手持ちアイテムです</li>
+      <li>収録内容は、エンティティ全55種＋防具22点になりました</li>
+    </ul>
+
+    <h3>v1.18.1で変わったこと（小変更）</h3>
+    <ul>
+      <li><strong>財布を作り替え</strong>：財布を右クリックすると財布ポーチが出てきて、ポーチをクリックすると普通のインベントリ画面（9マス）が開くようになりました。コインはアイテムのまま出し入れでき、ポーチはしゃがんで右クリックで中身ごと回収できます。旧バージョンで貯めた残高は、初めてポーチを出したときに自動でコインに換金されて中に入ります。従来のメニュー（フォーム）式の財布は廃止しました</li>
+      <li>収録内容は、エンティティ全56種＋防具22点になりました</li>
+    </ul>
+
+    <h3>v1.19で変わったこと</h3>
+    <ul>
+      <li><strong>お祭り・遊びセットを追加</strong>：右クリックでポップコーンがもらえるポップコーンマシン、乗ると跳ねるトランポリン、2人座れるレジャーシート、右クリックでピコピコ音が鳴るゲーム機が加わりました</li>
+      <li><strong>クリーパー凧を追加</strong>：手に持つと頭上にふわりと浮かぶ、手持ちアイテムです</li>
+      <li><strong>お祭りの食べ物5種を追加</strong>：ポップコーン・綿あめ・かき氷・たこ焼き・たい焼きが加わり、食べ物は14種になりました</li>
+      <li>収録内容は、エンティティ全60種＋防具22点になりました</li>
+    </ul>
+
+    <h3>v1.19.1で変わったこと（小変更）</h3>
+    <ul>
+      <li><strong>財布ポーチがついてくるようになりました</strong>：出した財布ポーチがプレイヤーについてくるようになり、離れても近くまで寄ってきます。回収したいときは、財布をもう一度使う（右クリック）と中身ごと手元に戻ります</li>
+      <li><strong>クリーパーお札3種を追加</strong>：千円札・五千円札・一万円札です。手に持って右クリックするとクリーパーコインに両替できます（千円札→100コイン×10枚、五千円札→×50枚、一万円札→×100枚）</li>
+    </ul>
+
+    <h3>v1.20で変わったこと</h3>
+    <ul>
+      <li><strong>お金まわりマシン3種を追加</strong>：コインを持って右クリックすると飲み物・食べ物がランダムで出る自動販売機、コインで抽選できて当たりは100コインや千円札のガチャマシン、お札とコインを両替できるATMが加わりました</li>
+      <li><strong>乗れる乗り物4種を追加</strong>：一輪車、荷台つきの三輪車、キックボード、雪や氷の上では速くなる雪そりが加わりました</li>
+      <li><strong>おうちグッズ3種を追加</strong>：27マス収納できる冷蔵庫（飾り用とは別）、右クリックでドラムが回る洗濯機、勝手にうろうろする掃除ロボットが加わりました</li>
+      <li>収録内容は、エンティティ全66種＋防具22点になりました</li>
+    </ul>
+
+    <h3>v1.20.1で変わったこと（小変更）</h3>
+    <ul>
+      <li><strong>置きカバンがついてくるようになりました</strong>：置いた手提げバッグがプレイヤーについてくるようになり、離れても近くまで寄ってきます。回収したいときは、カバンをもう一度使う（右クリック）と中身ごと手元に戻ります</li>
+    </ul>
+
+    <h3>v1.21で変わったこと</h3>
+    <ul>
+      <li><strong>財布とカバンの開き方を作り替え</strong>：財布やカバンを手に持って使うと、その場で財布（カバン）に<strong>乗った状態</strong>になり、そのままインベントリを開くと中身が出てくる方式になりました（財布は9マス、カバンは27マス）。置いたりクリックしたりしなくても、手に持ったまま中身を出し入れできます。乗ったまま歩くこともでき、降りるとまたプレイヤーについてきます。※この表示は現在<strong>実機で確認中</strong>です</li>
+      <li><strong>夏グッズ10種を追加</strong>：寝転べるハンモック、生の肉や魚を焼いて返してくれるBBQグリル、9マス収納のクーラーボックスと、手持ちアイテムの水筒・花火・水鉄砲・虫取り網・けん玉・ヨーヨー・ハンディ扇風機が加わりました</li>
+      <li>収録内容は、エンティティ全73種＋防具22点になりました</li>
+    </ul>
+
+    <h3>v1.22で変わったこと</h3>
+    <ul>
+      <li><strong>大きな乗り物2種を追加</strong>：居住スペースつきで2人乗りのクリーパーキャンピングカーと、はしごつきでほかの車より少し速いクリーパー消防車が加わりました</li>
+      <li><strong>お部屋の家具・小物9種を追加</strong>：4人座れるこたつ、本棚、運転すると風が出るエアコン、開け閉めできるノートPC、観葉植物、27マス収納の食器棚、アラームが鳴る目覚まし時計と、手持ちアイテムの虫眼鏡、食べられるピザとハンバーガーが加わりました（ピザとハンバーガーで食べ物は16種に）</li>
+      <li>収録内容は、エンティティ82種＋防具22点になりました</li>
+    </ul>
+
+    <h3>v1.23で変わったこと</h3>
+    <ul>
+      <li><strong>大きな乗り物2種を追加</strong>：4人乗りのクリーパーバスと、後ろのドラムがくるくる回るクリーパーミキサー車が加わりました</li>
+      <li><strong>家電と小物10種を追加</strong>：食べ物を温める電子レンジ、おにぎりが出る炊飯器、加湿器、右クリックで音階が鳴るピアノ、27マス収納の宅配ボックス、乗ると数字が出る体重計、財布やカバンと同じ「乗って開く」9マス収納のスーツケース、寝袋と、手持ちアイテムの掃除機・ドライヤーが加わりました</li>
+      <li><strong>水着セットを作り替え</strong>：パステルミント＋ピンクの水玉に一新し、2段フリル、フリルスカート型のボトム、胸元・ウエスト・水泳帽の大きなピンクのリボンがつきました。クリーパーの顔は小さなワンポイントです</li>
+      <li>収録内容は、エンティティ92種＋防具22点になりました</li>
+    </ul>
+
+    <h3>v1.24で変わったこと</h3>
+    <ul>
+      <li><strong>働く車2種を追加</strong>：畑仕事のクリーパートラクターと、アームが上下するクリーパーフォークリフトが加わりました</li>
+      <li><strong>楽器とインテリア5種を追加</strong>：叩くと音が鳴る太鼓、くるくる回る地球儀、魚が泳ぐ水槽、望遠鏡と、手持ちアイテムのギターが加わりました</li>
+      <li><strong>キッチン家電2種と食べ物・飲み物3種を追加</strong>：オーブンとコーヒーメーカーが加わり、コーヒーは飲むと空のコップに戻ります。焼き芋と肉まんも加わり、食べ物は18種になりました</li>
+      <li>収録内容は、<strong>エンティティ100種</strong>＋防具22点になりました。ついに100種到達です</li>
+    </ul>
+
+    <h3>v1.25で変わったこと</h3>
+    <ul>
+      <li><strong>クリーパー動物5種を追加</strong>：背中に乗れるキリンとぞう、魚で懐いて水を泳ぐペンギン、空を飛ぶフクロウ、水を泳ぐカメが加わりました</li>
+      <li><strong>新しい服3セット（7点）を追加</strong>：メイドセット（ヘッドドレス・ドレス・スカート）、サンタ服（上着・ズボン）、セーラー服（上着・スカート）が着られる防具に加わりました</li>
+      <li>収録内容は、エンティティ105種＋防具29点になりました</li>
+    </ul>
+
+    <h3>v1.26で変わったこと</h3>
+    <ul>
+      <li><strong>UFO3種を追加</strong>：中に入って操縦できる円盤型UFO（1人乗り）、4人乗りの大型円盤UFO、10人乗りで超高速の葉巻型UFOが加わりました。葉巻型は<strong>高さ240以上まで上がるとワームホールが発動してエンドへ行ける</strong>往復仕様です。3種とも、乗っている時にしゃがむと壁が透明になって外が見えます（※端末によっては、しゃがむ操作が降車と競合して降りてしまう場合があります）</li>
+      <li><strong>帆船とお部屋・小物グッズ8種を追加</strong>：2人乗りの帆船、ゆっくり回るミニ観覧車、蛇口つきのシンク、光って見えるシャンデリア（光源ではありません）、チャイムが鳴るドアベル、チリンと鳴る風鈴と、手持ちアイテムの双眼鏡、背負えるランドセルが加わりました</li>
+      <li><strong>食べ物3種を追加</strong>：ラーメン・餃子・シュークリームが加わり、食べ物は21種になりました</li>
+      <li>収録内容は、エンティティ114種＋防具30点になりました</li>
+    </ul>
+
+    <h3>v1.27で変わったこと</h3>
+    <ul>
+      <li><strong>学校グッズ10種を追加</strong>：履ける上靴、お掃除のほうき・ぞうきん・ちりとり、勉強の国語の教科書・算数の教科書・ノート・鉛筆・消しゴムと、27マス収納の掃除ロッカーが加わりました</li>
+      <li>収録内容は、エンティティ115種＋防具31点になりました</li>
+    </ul>
+
+    <h3>v1.28で変わったこと</h3>
+    <ul>
+      <li>2026-12-09 v1.28：ジェットパック・ゴーカート・パラグライダー・ドローンなど遊び道具12点を追加（全127種）</li>
+      <li>収録内容は、エンティティ127種＋防具31点になりました</li>
+    </ul>
+
+    <h3>v1.29で変わったこと</h3>
+    <ul>
+      <li>2026-12-10 v1.29：スロットマシン・クレーンゲーム・操作テレビなど使えるアイテム12点を追加（全139種）</li>
+      <li>収録内容は、エンティティ139種＋防具31点になりました</li>
+    </ul>
+
+    <h3>v1.30で変わったこと</h3>
+    <ul>
+      <li>2026-12-10 v1.30：モンスタートラック・パトカー・フリーフォールタワーなど楽しい乗り物と屋台12点を追加（全151種）</li>
+      <li>収録内容は、エンティティ151種＋防具31点になりました</li>
+    </ul>
+
+    <h3>v1.32で変わったこと</h3>
+    <ul>
+      <li>2026-12-10 v1.32：サッカー・野球・ボウリングなど遊べるスポーツ用品12セットを追加（全175種）</li>
+      <li>収録内容は、エンティティ170種＋防具31点＋手持ちアイテム21点になりました</li>
+    </ul>
+
+    <h3>v1.31で変わったこと</h3>
+    <ul>
+      <li>2026-12-10 v1.31：レジ・セルフレジ・ショッピングカートなどスーパーのお買い物アイテム12点を追加（全163種）</li>
+      <li>収録内容は、エンティティ160種＋防具31点＋手持ちアイテム13点になりました</li>
+    </ul>
+
+    <h3>v1.33で変わったこと</h3>
+    <ul>
+      <li>2026-12-10 v1.33：特大のクリーパー盆栽や育つ盆栽など盆栽・生け花12点を追加（全187種）</li>
+      <li>収録内容は、エンティティ182種＋防具31点＋手持ちアイテム21点になりました</li>
+    </ul>
+
+    <h3>v1.34で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.34：空飛ぶほうき・魔法陣・ランプの精など魔法道具12点を追加（全199種）</li>
+      <li>収録内容は、エンティティ191種＋防具33点＋手持ちアイテム24点になりました</li>
+    </ul>
+
+    <h3>v1.35で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.35：射的・金魚すくい・くじ引きなど縁日のミニゲームと屋台12点を追加（全211種）</li>
+      <li>収録内容は、エンティティ203種＋防具34点＋手持ちアイテム28点になりました</li>
+    </ul>
+
+    <h3>v1.36で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.36：フライパン・まな板・ミキサー・炊飯器プロ・オーブンプロと食材・料理12点を追加（全223種）</li>
+      <li>収録内容は、エンティティ208種＋防具34点＋手持ちアイテム40点になりました</li>
+    </ul>
+
+    <h3>v1.37で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.37：病院ベッド・車椅子・心電図モニターと治療アイテム12点を追加（全235種）</li>
+      <li>収録内容は、エンティティ215種＋防具36点＋手持ちアイテム44点になりました</li>
+    </ul>
+
+    <h3>v1.38で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.38：猫・小鳥のペットとペット用品12点を追加（全247種）</li>
+      <li>収録内容は、エンティティ224種＋防具36点＋手持ちアイテム47点になりました</li>
+    </ul>
+
+    <h3>v1.39で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.39：テントプロ・焚き火・釣り竿プロなどキャンプ用品12点を追加（全259種）</li>
+      <li>収録内容は、エンティティ233種＋防具36点＋手持ちアイテム53点になりました</li>
+    </ul>
+
+    <h3>v1.40で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.40：雪だるま・そり・かまくら・露天風呂など冬のアイテム12点を追加（全271種）</li>
+      <li>収録内容は、エンティティ239種＋防具39点＋手持ちアイテム56点になりました</li>
+    </ul>
+
+    <h3>v1.41で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.41：ビーチパラソル・砂の城・宝箱・ボートプロなど海のアイテム12点を追加（全285種）</li>
+      <li>収録内容は、エンティティ247種＋防具42点＋手持ちアイテム59点になりました</li>
+    </ul>
+
+    <h3>v1.42で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.42：ピアノプロ・ギター・ドラムなど音の出る楽器12点を追加（全297種）</li>
+      <li>収録内容は、エンティティ255種＋防具43点＋手持ちアイテム62点になりました</li>
+    </ul>
+
+    <h3>v1.43で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.43：理科実験・黒板・跳び箱・給食など学校アイテム第2弾12点を追加（全309種）</li>
+      <li>収録内容は、エンティティ263種＋防具43点＋手持ちアイテム66点になりました</li>
+    </ul>
+
+    <h3>v1.44で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.44：クリーパーシールドと貼れるシール・シール帳12点を追加（全321種）</li>
+      <li>収録内容は、エンティティ272種＋防具43点＋手持ちアイテム75点になりました</li>
+    </ul>
+
+    <h3>v1.45で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.45：観覧車プロ・コースタープロ・ドロップタワーなど遊園地アトラクション12点を追加（全333種）</li>
+      <li>収録内容は、エンティティ283種＋防具43点＋手持ちアイテム78点になりました</li>
+    </ul>
+
+    <h3>v1.46で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.46：花壇・スプリンクラー・ハーブガーデンなどお庭アイテム12点を追加（全345種）</li>
+      <li>収録内容は、エンティティ293種＋防具43点＋手持ちアイテム81点になりました</li>
+    </ul>
+
+    <h3>v1.47で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.47：トースター・冷蔵庫プロ・コック帽などキッチン第2弾12点を追加（全357種）</li>
+      <li>収録内容は、エンティティ300種＋防具45点＋手持ちアイテム86点になりました</li>
+    </ul>
+
+    <h3>v1.48で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.48：ソファプロ・天蓋ベッド・郵便ポストなどおうち家具第2弾12点を追加（全369種）</li>
+      <li>収録内容は、エンティティ311種＋防具45点＋手持ちアイテム87点になりました</li>
+    </ul>
+
+    <h3>v1.49で変わったこと</h3>
+    <ul>
+      <li>2026-12-11 v1.49：電車・タクシー・消防車プロ・リムジンなど乗り物第2弾12点を追加（全381種）</li>
+      <li>収録内容は、エンティティ323種＋防具45点＋手持ちアイテム87点になりました</li>
+    </ul>
+  </div>
+
+  <h2>使い方（スマホ版・かんたん）</h2>
+  <div class="steps">
+    <ol>
+      <li>ダウンロードした <strong>creeper_vehicles.mcaddon</strong> をタップして開く → マイクラが起動してインポートされます</li>
+      <li>ワールドを新規作成（または既存ワールドの設定を開く）</li>
+      <li>「リソースパック」と「ビヘイビアパック」の<strong>両方</strong>で Creeper Vehicles を有効化する</li>
+      <li>ゲームモードを<strong>クリエイティブ</strong>にしてワールドに入り、スポーンエッグから呼び出して遊ぶ（コマンドを使う場合は「チートの実行」も ON にしてください）</li>
+    </ol>
+  </div>
+
+
+  <footer>
+    konoka2018 ― クリーパー乗り物セット v1.49<br>
+    本アドオンは非公式のファンメイド作品です。Minecraft 公式製品ではありません。
+  </footer>
+</div>
+<script>
+  const GITHUB_REPO = 'getegeteakete/konoka2018';
+  const RELEASE_TAG = 'v1.49';
+  const RELEASE_API_URL = 'https://api.github.com/repos/getegeteakete/konoka2018/releases/tags/v1.49';
+  const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  const pageParams = new URLSearchParams(location.search);
+  const utm = {};
+  UTM_KEYS.forEach(function (key) {
+    const v = pageParams.get(key) || sessionStorage.getItem('konoka2018_' + key);
+    if (v) { utm[key] = v; try { sessionStorage.setItem('konoka2018_' + key, v); } catch (e) {} }
+  });
+  function withUtm(url) {
+    const keys = Object.keys(utm);
+    if (!keys.length) return url;
+    const u = new URL(url, location.href);
+    keys.forEach(function (key) { u.searchParams.set(key, utm[key]); });
+    return u.toString();
+  }
+  const btnDownload = document.getElementById('btn-download');
+  const linkFallback = document.getElementById('link-fallback');
+  if (btnDownload) btnDownload.href = withUtm(btnDownload.href);
+  if (linkFallback) linkFallback.href = withUtm(linkFallback.href);
+  const countEl = document.getElementById('download-count');
+  if (countEl) {
+    fetch(RELEASE_API_URL, { headers: { 'Accept': 'application/vnd.github+json' } })
+      .then(function (res) { if (!res.ok) throw new Error('GitHub API ' + res.status); return res.json(); })
+      .then(function (release) {
+        const total = (release.assets || []).reduce(function (sum, a) { return sum + (a.download_count || 0); }, 0);
+        countEl.textContent = total.toLocaleString('ja-JP');
+      }).catch(function () { countEl.textContent = '―'; });
+  }
+  function trackDownload(which, href) {
+    const data = Object.assign({ version: RELEASE_TAG, file: href || 'creeper_vehicles.mcaddon', link: which }, utm);
+    if (typeof window.va === 'function') window.va('event', { name: 'download', data: data });
+    if (typeof window.gtag === 'function') window.gtag('event', 'download', data);
+  }
+  if (btnDownload) btnDownload.addEventListener('click', function () { trackDownload('github_release', btnDownload.href); });
+  if (linkFallback) linkFallback.addEventListener('click', function () { trackDownload('site_fallback', linkFallback.href); });
+  document.querySelectorAll('a[href*="releases/download/"], a[download]').forEach(function (a) {
+    if (a === btnDownload || a === linkFallback) return;
+    a.addEventListener('click', function () { trackDownload('pack_download', a.href); });
+  });
+  document.querySelectorAll('.btn-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const text = btn.getAttribute('data-cmd');
+      function done() {
+        const original = btn.textContent;
+        btn.textContent = 'コピーしました ✓';
+        btn.classList.add('copied');
+        setTimeout(function () { btn.textContent = original; btn.classList.remove('copied'); }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text); done(); });
+      } else { fallbackCopy(text); done(); }
+    });
+  });
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+</script>
+</body>
+</html>

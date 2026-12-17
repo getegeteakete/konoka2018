@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://konoka2018.vercel.app/sitemap.xml

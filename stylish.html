@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>おしゃれシリーズ | konoka2018</title>
+<meta name="description" content="白＋木目＋真鍮の北欧風デザインのおしゃれ系マイクラ統合版アドオン9種とドザえもんのダウンロードページ。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://konoka2018.vercel.app/stylish.html">
+<meta property="og:title" content="おしゃれシリーズ | konoka2018">
+<meta property="og:description" content="白＋木目＋真鍮の北欧風デザインのおしゃれ系マイクラ統合版アドオン9種とドザえもんのダウンロードページ。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://konoka2018.vercel.app/stylish.html">
+<meta property="og:image" content="https://konoka2018.vercel.app/img/stylish-cafe.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="おしゃれシリーズ | konoka2018">
+<meta name="twitter:description" content="白＋木目＋真鍮の北欧風デザインのおしゃれ系マイクラ統合版アドオン9種とドザえもんのダウンロードページ。">
+<meta name="twitter:image" content="https://konoka2018.vercel.app/img/stylish-cafe.webp">
+<script>
+  const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+  if (GA_MEASUREMENT_ID && !GA_MEASUREMENT_ID.includes('XXXX')) {
+    const gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+    document.head.appendChild(gaScript);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_MEASUREMENT_ID);
+  }
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
+<style>
+  :root {
+    --green: #3fae2a;
+    --green-dark: #2b7a1d;
+    --green-light: #7ed957;
+    --bg: #10160e;
+    --card: #1c2618;
+    --text: #f2f7ee;
+    --muted: #b9c9b0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px 64px; }
+  header {
+    text-align: center;
+    padding: 48px 16px 24px;
+  }
+  .site-name {
+    font-size: 14px; letter-spacing: .35em; color: var(--green-light);
+    text-transform: uppercase; margin-bottom: 8px;
+  }
+  h1 { font-size: clamp(26px, 6vw, 42px); line-height: 1.3; }
+  .lead { color: var(--muted); margin-top: 12px; font-size: clamp(14px, 3.8vw, 17px); }
+  .version {
+    display: inline-block; margin-top: 14px; padding: 2px 14px;
+    border: 1px solid var(--green); border-radius: 999px;
+    color: var(--green-light); font-size: 14px;
+  }
+  .download-box {
+    text-align: center; margin: 28px auto 8px; padding: 28px 16px;
+    background: var(--card); border: 2px solid var(--green-dark); border-radius: 16px;
+  }
+  .download-count { font-size: 18px; margin-bottom: 14px; }
+  .download-count strong { color: var(--green-light); font-size: 24px; }
+  .btn-download {
+    display: inline-block; width: min(520px, 100%);
+    padding: 18px 24px; border-radius: 12px;
+    background: linear-gradient(180deg, var(--green-light), var(--green));
+    color: #0c1408; font-size: clamp(18px, 5vw, 22px); font-weight: 800;
+    text-decoration: none; box-shadow: 0 6px 0 var(--green-dark);
+  }
+  .btn-download:active { transform: translateY(3px); box-shadow: 0 3px 0 var(--green-dark); }
+  .fallback { margin-top: 14px; font-size: 13px; color: var(--muted); }
+  .fallback a { color: var(--muted); }
+  .file-info { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  h2 { font-size: clamp(20px, 5vw, 26px); margin: 44px 0 16px; text-align: center; }
+  .grid {
+    display: grid; gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .item {
+    background: var(--card); border-radius: 14px; overflow: hidden;
+    border: 1px solid #2c3d26;
+  }
+  .item img { width: 100%; height: 190px; object-fit: cover; display: block; }
+  .item .body { padding: 14px 16px 18px; }
+  .item h3 { font-size: 18px; margin-bottom: 6px; }
+  .item p { color: var(--muted); font-size: 14px; }
+  .item ul { color: var(--muted); font-size: 13px; padding-left: 18px; margin: 8px 0 4px; }
+  .item ul li { margin: 3px 0; }
+  .btn-pf {
+    display: inline-block; width: 100%; text-align: center; margin-top: 12px;
+    padding: 12px 16px; border-radius: 10px;
+    background: linear-gradient(180deg, var(--green-light), var(--green));
+    color: #0c1408; font-size: 16px; font-weight: 800;
+    text-decoration: none; box-shadow: 0 4px 0 var(--green-dark);
+  }
+  .btn-pf:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--green-dark); }
+  .pf-fallback { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: center; }
+  .pf-fallback a { color: var(--muted); }
+  .steps {
+    background: var(--card); border-radius: 14px; padding: 20px 22px;
+    border: 1px solid #2c3d26;
+  }
+  .steps ol { padding-left: 22px; }
+  .steps li { margin: 8px 0; }
+  .steps ul { padding-left: 20px; margin: 6px 0; }
+  .steps h3 { font-size: 17px; margin: 22px 0 8px; color: var(--green-light); }
+  .steps h3:first-child { margin-top: 0; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 12px; }
+  .cmd-list { display: flex; flex-direction: column; gap: 10px; margin: 12px 0; }
+  .cmd-row {
+    display: flex; align-items: stretch; gap: 8px; flex-wrap: wrap;
+  }
+  .cmd-label { width: 100%; font-size: 14px; font-weight: 700; }
+  .cmd {
+    flex: 1 1 320px; display: flex; align-items: center;
+    background: #0a0f08; border: 1px solid var(--green-dark); border-radius: 8px;
+    padding: 10px 12px; overflow-x: auto;
+  }
+  .cmd code {
+    font-family: "SFMono-Regular", Consolas, "Courier New", monospace;
+    font-size: 14px; white-space: nowrap; color: #d9ffd0;
+  }
+  .btn-copy {
+    flex: 0 0 auto; padding: 10px 18px; border: none; border-radius: 8px;
+    background: var(--green); color: #0c1408; font-size: 14px; font-weight: 800;
+    cursor: pointer;
+  }
+  .btn-copy:active { transform: translateY(2px); }
+  .btn-copy.copied { background: var(--green-light); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 56px; }
+
+  .site-nav{position:sticky;top:0;z-index:10;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px 8px;background:rgba(16,22,14,.96);border-bottom:1px solid #2c3d26}
+  .site-nav a{color:var(--text);text-decoration:none;padding:8px 14px;border:1px solid var(--green-dark);border-radius:999px;font-weight:700;font-size:14px}
+  .site-nav a:hover,.site-nav a[aria-current="page"]{background:var(--green);color:#0c1408}
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="サイト内ナビゲーション"><a href="index.html">トップ</a><a href="creeper.html">クリーパー</a><a href="stylish.html" aria-current="page">おしゃれ</a><a href="portfolio.html">ポートフォリオ</a><a href="guide.html">使い方</a></nav>
+<div class="wrap">
+
+  <header><div class="site-name">konoka2018</div><h1>おしゃれシリーズ</h1>
+  <p class="lead">白＋木目＋真鍮の北欧風デザイン。アイテムで置けるおしゃれ系パック9種。</p></header>
+  <h2>☕ おしゃれ系パック（9種）</h2>
+  <div class="grid">
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/asagao.webp" alt="朝顔浴衣セット（濃い青地に朝顔柄の浴衣・草履・うちわ）">
+      <div class="body">
+        <h3>👘 朝顔浴衣セット</h3>
+        <p>濃い青地に朝顔の柄の浴衣（上・下）、後ろの帯リボン、ちゃんと履ける草履、おまけの朝顔うちわまで、クリーパー柄ではない普通の可愛い浴衣の軽い単体パックです。</p>
+        <p>全4点・約36KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/asagao-v1/asagao_yukata.mcaddon" download>⬇ 朝顔浴衣セットをダウンロード（無料）</a>
+      </div>
+    </div>
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/stylish-ropeway.webp" alt="おしゃれロープウェイ＆洗濯セット（ロープウェイ・洗濯機・物干し竿）">
+      <div class="body">
+        <h3>🚠 おしゃれロープウェイ＆洗濯セット</h3>
+        <p>乗り場を2つ置いて3人で乗れるロープウェイ、小さくなった洗濯機で服も装備も全部洗えて、ちゃんと作り込んだ物干し竿に干せる。洗濯カゴ・たたみ台・アイロン台・洗剤棚の洗濯家具つき。白＋木目＋真鍮の北欧風デザインで、アイテムとして持って置ける軽い単体パックです。</p>
+        <p>全21点・約173KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/stylish-ropeway-v1/stylish_ropeway_wash.mcaddon" download>⬇ おしゃれロープウェイ＆洗濯セットをダウンロード（無料）</a>
+      </div>
+    </div>
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/stylish-daily.webp" alt="おしゃれ日用品セット（トースター・コーヒーメーカー・冷蔵庫・ロボット掃除機など）">
+      <div class="body">
+        <h3>🏠 おしゃれ日用品セット</h3>
+        <p>トースター、コーヒーメーカー、電子レンジ、冷蔵庫、扇風機、ロボット掃除機、手持ち掃除機と砥石まで、白＋木目＋真鍮の北欧風デザインで実際に使える日用品セット。アイテムとして持って置ける軽い単体パックです。</p>
+        <p>13点＋おまけ3点・約202KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/stylish-daily-v1/stylish_daily.mcaddon" download>⬇ おしゃれ日用品セットをダウンロード（無料）</a>
+      </div>
+    </div>
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/wind-glider.webp" alt="風のグライダー（細長い翼に立って乗る一人乗りグライダー）">
+      <div class="body">
+        <h3>🪽 風のグライダー</h3>
+        <p>細長い翼に立って乗って、風に乗って滑空する一人乗りグライダー。上昇気流でふわりと浮き上がり、速度切替とそっと着地もできる、白＋木目＋真鍮のおしゃれデザインです。</p>
+        <p>全5点・約83KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/wind-glider-v1/wind_glider.mcaddon" download>⬇ 風のグライダーをダウンロード（無料）</a>
+      </div>
+    </div>
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/stylish-cafe.webp" alt="おしゃれカフェ家具セット（カフェテーブル・ソファ席・エスプレッソマシン・ケーキショーケースなど）">
+      <div class="body">
+        <h3>☕ おしゃれカフェ家具セット</h3>
+        <p>カフェテーブル、ソファ席、カウンター、エスプレッソマシン、ケーキショーケース、ペンダントライトまで、白＋木目＋真鍮の北欧風デザイン。アイテムとして持って置ける軽い単体パックです。</p>
+        <p>12点＋おまけ・約189KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/stylish-cafe-v1/stylish_cafe.mcaddon" download>⬇ おしゃれカフェ家具セットをダウンロード（無料）</a>
+      </div>
+    </div>
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/stylish-garden.webp" alt="おしゃれガーデンセット（ガーデンベンチ・バラのアーチ・噴水・ハンモックなど）">
+      <div class="body">
+        <h3>🌿 おしゃれガーデンセット</h3>
+        <p>ガーデンベンチ、バラのアーチ、噴水、花壇、ハンモック、物置小屋、芝刈り機まで、白＋木目＋真鍮の北欧風デザイン。アイテムとして持って置ける軽い単体パックです。</p>
+        <p>12点＋おまけ・約204KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/stylish-garden-v1/stylish_garden.mcaddon" download>⬇ おしゃれガーデンセットをダウンロード（無料）</a>
+      </div>
+    </div>
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/stylish-camp.webp" alt="おしゃれキャンプセット（テント・焚き火台・ランタン・クーラーボックスなど）">
+      <div class="body">
+        <h3>⛺ おしゃれキャンプセット</h3>
+        <p>テント、焚き火台、ランタン、キャンプチェア、クーラーボックス、寝袋、天体望遠鏡まで、白＋木目＋真鍮の北欧風デザイン。アイテムとして持って置ける軽い単体パックです。</p>
+        <p>12点＋おまけ・約183KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/stylish-camp-v1/stylish_camp.mcaddon" download>⬇ おしゃれキャンプセットをダウンロード（無料）</a>
+      </div>
+    </div>
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/stylish-vehicle.webp" alt="おしゃれ乗り物セット（自転車・スクーター・小型オープンカー・三輪カーゴバイクなど）">
+      <div class="body">
+        <h3>🚲 おしゃれ乗り物セット</h3>
+        <p>自転車、スクーター、小型オープンカー、三輪カーゴバイク、キックボードまで、白＋木目＋真鍮の北欧風デザインで実際に乗れる乗り物セット。アイテムとして持って置ける軽い単体パックです。</p>
+        <p>乗り物6種＋アイテム10種・約153KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/stylish-vehicle-v1/stylish_vehicle.mcaddon" download>⬇ おしゃれ乗り物セットをダウンロード（無料）</a>
+      </div>
+    </div>
+<div class="item series-stylish" data-plan="future-paid-candidate">
+      <img src="img/stylish-heli.webp" alt="おしゃれヘリコプター（5人乗りヘリコプターとヘリポート）">
+      <div class="body">
+        <h3>🚁 おしゃれヘリコプター</h3>
+        <p>大きなガラスキャノピーの5人乗りヘリコプター。ホバリングしながら視点の向きに飛べて、速度切替とそっと着地もできる。ヘリポートつき、白＋木目＋真鍮のおしゃれデザインです。</p>
+        <p>全7点・約108KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/stylish-heli-v1/stylish_helicopter.mcaddon" download>⬇ おしゃれヘリコプターをダウンロード（無料）</a>
+      </div>
+    </div>
+  </div>
+  <h2>💧 その他キャラクター</h2>
+  <div class="grid">
+<div class="item">
+      <img src="img/dozaemon.webp" alt="ドザえもん（水面に浮かぶ青い水のキャラクター）">
+      <div class="body">
+        <h3>💧 ドザえもん</h3>
+        <p>半透明の青い丸い水のキャラクター。水面に仰向けにぷかぷか浮かんで漂い、陸ではぷるぷる跳ねながらついてくる。タップすると意味不明な一言を言う、アイテムで呼び出せる軽い単体パックです。</p>
+        <p>全5点・約100KB</p>
+        <a class="btn-pf" href="https://github.com/getegeteakete/konoka2018/releases/download/dozaemon-v1/dozaemon.mcaddon" download>⬇ ドザえもんをダウンロード（無料）</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    konoka2018 ― クリーパー乗り物セット v1.49<br>
+    本アドオンは非公式のファンメイド作品です。Minecraft 公式製品ではありません。
+  </footer>
+</div>
+<script>
+  const GITHUB_REPO = 'getegeteakete/konoka2018';
+  const RELEASE_TAG = 'v1.49';
+  const RELEASE_API_URL = 'https://api.github.com/repos/getegeteakete/konoka2018/releases/tags/v1.49';
+  const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  const pageParams = new URLSearchParams(location.search);
+  const utm = {};
+  UTM_KEYS.forEach(function (key) {
+    const v = pageParams.get(key) || sessionStorage.getItem('konoka2018_' + key);
+    if (v) { utm[key] = v; try { sessionStorage.setItem('konoka2018_' + key, v); } catch (e) {} }
+  });
+  function withUtm(url) {
+    const keys = Object.keys(utm);
+    if (!keys.length) return url;
+    const u = new URL(url, location.href);
+    keys.forEach(function (key) { u.searchParams.set(key, utm[key]); });
+    return u.toString();
+  }
+  const btnDownload = document.getElementById('btn-download');
+  const linkFallback = document.getElementById('link-fallback');
+  if (btnDownload) btnDownload.href = withUtm(btnDownload.href);
+  if (linkFallback) linkFallback.href = withUtm(linkFallback.href);
+  const countEl = document.getElementById('download-count');
+  if (countEl) {
+    fetch(RELEASE_API_URL, { headers: { 'Accept': 'application/vnd.github+json' } })
+      .then(function (res) { if (!res.ok) throw new Error('GitHub API ' + res.status); return res.json(); })
+      .then(function (release) {
+        const total = (release.assets || []).reduce(function (sum, a) { return sum + (a.download_count || 0); }, 0);
+        countEl.textContent = total.toLocaleString('ja-JP');
+      }).catch(function () { countEl.textContent = '―'; });
+  }
+  function trackDownload(which, href) {
+    const data = Object.assign({ version: RELEASE_TAG, file: href || 'creeper_vehicles.mcaddon', link: which }, utm);
+    if (typeof window.va === 'function') window.va('event', { name: 'download', data: data });
+    if (typeof window.gtag === 'function') window.gtag('event', 'download', data);
+  }
+  if (btnDownload) btnDownload.addEventListener('click', function () { trackDownload('github_release', btnDownload.href); });
+  if (linkFallback) linkFallback.addEventListener('click', function () { trackDownload('site_fallback', linkFallback.href); });
+  document.querySelectorAll('a[href*="releases/download/"], a[download]').forEach(function (a) {
+    if (a === btnDownload || a === linkFallback) return;
+    a.addEventListener('click', function () { trackDownload('pack_download', a.href); });
+  });
+  document.querySelectorAll('.btn-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const text = btn.getAttribute('data-cmd');
+      function done() {
+        const original = btn.textContent;
+        btn.textContent = 'コピーしました ✓';
+        btn.classList.add('copied');
+        setTimeout(function () { btn.textContent = original; btn.classList.remove('copied'); }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text); done(); });
+      } else { fallbackCopy(text); done(); }
+    });
+  });
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+</script>
+</body>
+</html>
