@@ -56,7 +56,7 @@
     color: var(--text);
     line-height: 1.7;
   }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px 64px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 16px 64px; }
   header {
     text-align: center;
     padding: 48px 16px 24px;
@@ -92,26 +92,33 @@
   h2 { font-size: clamp(20px, 5vw, 26px); margin: 44px 0 16px; text-align: center; }
   .grid {
     display: grid; gap: 16px;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   }
   .item {
     background: var(--card); border-radius: 14px; overflow: hidden;
     border: 1px solid #2c3d26;
+    display: flex; flex-direction: column;
   }
   .item img { width: 100%; height: 190px; object-fit: cover; display: block; }
-  .item .body { padding: 14px 16px 18px; }
+  .item .body { padding: 14px 16px 18px; flex: 1; display: flex; flex-direction: column; }
   .item h3 { font-size: 18px; margin-bottom: 6px; }
-  .item p { color: var(--muted); font-size: 14px; }
-  .item ul { color: var(--muted); font-size: 13px; padding-left: 18px; margin: 8px 0 4px; }
+  .item p { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+  .item ul { color: var(--muted); font-size: 13px; padding-left: 18px; margin: 8px 0 12px; }
   .item ul li { margin: 3px 0; }
   .btn-pf {
-    display: inline-block; width: 100%; text-align: center; margin-top: 12px;
+    display: inline-block; width: 100%; text-align: center; margin-top: auto;
     padding: 12px 16px; border-radius: 10px;
     background: linear-gradient(180deg, var(--green-light), var(--green));
     color: #0c1408; font-size: 16px; font-weight: 800;
     text-decoration: none; box-shadow: 0 4px 0 var(--green-dark);
   }
   .btn-pf:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--green-dark); }
+  @media (max-width: 600px) {
+    .wrap { padding: 0 12px 48px; }
+    .grid { gap: 12px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+    .item img { height: 130px; }
+    .item .body { padding: 12px 12px 14px; }
+  }
   .pf-fallback { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: center; }
   .pf-fallback a { color: var(--muted); }
   .steps {
